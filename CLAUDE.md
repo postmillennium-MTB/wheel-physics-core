@@ -27,6 +27,7 @@ validation/                Checks engine.js against bike-wheel-calc
 papers/                    Ford's own published papers (his work, cited)
 literature/                Wheel-mechanics papers by other authors
 literature/bike-tech-archive/  Full 24-issue run of Bike Tech (1982-1986)
+literature/patents/        Wheel truing/tensioning patents (reference only)
 third-party/dashdotrobot/  All of Ford's other repos, archived as git submodules
 CREDITS.md                 Full attribution + per-submodule license status
 ```
