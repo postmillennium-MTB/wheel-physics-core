@@ -13,6 +13,8 @@ would blur that at a glance. See `papers/README.md` for his papers and
 | [`minguez-vogwell-2008-analytical-model-radial-stiffness.pdf`](./minguez-vogwell-2008-analytical-model-radial-stiffness.pdf) | Mínguez, J.M., Vogwell, J. (2008). "An analytical model to study the radial stiffness and spoke load distribution in a modern racing bicycle wheel." *Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science*, 222(4), pp. 563-576. [DOI: 10.1243/09544062JMES802](https://doi.org/10.1243/09544062jmes802). Self-archived via University of Bath's Opus repository. |
 | [`bike-tech-archive/bike-tech-v4n3-jun1985.pdf`](./bike-tech-archive/bike-tech-v4n3-jun1985.pdf) | Price, D., Akers, A. (1985). "Stiffness Characteristics of Bicycle Wheels." *Bike Tech*, 4(3), pp. 1-7, Rodale Press, Emmaus, PA. Widely cited (e.g. by Gavin 1996 above) but had no PDF anywhere online until this archive — see `bike-tech-archive/README.md` for the full periodical run it came from. |
 | [`bike-tech-archive/bike-tech-v3n4-aug1984.pdf`](./bike-tech-archive/bike-tech-v3n4-aug1984.pdf) | Allen, J.S. (1984). "A Musical Test for Correct Spoke Tension." *Bike Tech*, 3(4), Aug. 1984, Rodale Press. Inside the archived issue. |
+| [`redfield-sutela-2012-mtb-wheel-endurance-testing.pdf`](./redfield-sutela-2012-mtb-wheel-endurance-testing.pdf) | Redfield, R.C., Sutela, C. (2012). "Mountain bike wheel endurance testing and modeling." *Procedia Engineering*, 34, pp. 658–663 (9th Conference of the International Sports Engineering Association). [DOI: 10.1016/j.proeng.2012.04.112](https://doi.org/10.1016/j.proeng.2012.04.112). U.S. government work; open access, CC BY-NC-ND. |
+| [`meijaard-2007-bicycle-balance-and-steer-benchmark.pdf`](./meijaard-2007-bicycle-balance-and-steer-benchmark.pdf) | Meijaard, J.P., Papadopoulos, J.M., Ruina, A., Schwab, A.L. (2007). "Linearized dynamics equations for the balance and steer of a bicycle: a benchmark and review." Author-generated preprint, final revision 9 June 2007. Bike handling, not wheel strength; see below. |
 
 ## Copyright note on the Brandt book
 
@@ -94,6 +96,49 @@ Table 1 gives the measured pitch for each spoke length at one stress. The
 Lab's INSIGHTS tab uses that table for its spoke-pitch chart and keyboard.
 It is not part of `js/engine.js`; the engine supplies only the drive- and
 non-drive-side tensions the chart turns into notes.
+
+## What's in the Redfield & Sutela paper, briefly
+
+A model of a bump-drum endurance rig (the machine that spins a loaded
+wheel against a drum with bumps on it to wear it out), checked against
+data recorded during a wheel test, written at the U.S. Air Force Academy
+with SRAM's Colorado Springs development centre. It is about making
+accelerated durability tests repeatable, not about predicting a given
+wheel's strength or stiffness, so nothing in `js/engine.js` comes from it.
+It names the failure modes MTB wheel testing sees (loss of lateral
+stability, spoke breakage, rim or hub cracking) and cites Gavin (1996) and
+Mínguez & Vogwell (2008), both above. Relevant background for any future
+fatigue or Simulation-tab work, alongside Gavin's S-N data.
+
+## What's in the Meijaard et al. benchmark, briefly
+
+The standard benchmark for the linearized equations of a bicycle's balance
+and steering (the "Whipple" model), the equations JBike6 implements. The
+wheels in it are rigid discs, so it says nothing about spokes, rim
+stiffness or wheel strength, and nothing in `js/engine.js` comes from it.
+It is kept because Jim Papadopoulos, a co-author here, is also Ford's
+co-author on the 2016 buckling paper and 2017 radial-collapse slides in
+`papers/`, and holds the wheel-truing patent below.
+
+## Patents (`patents/`)
+
+Patents on wheel truing and tensioning machines. They describe how wheels
+are built and trued, not the wheel mechanics the engine computes, and
+nothing in `js/engine.js` comes from them. Named
+`<inventor>-<year>-<patent number>-<slug>.pdf`, with the year of grant or
+publication.
+
+| File | Citation |
+|---|---|
+| [`patents/jaumes-1970-us3507027-centering-spoked-wheels.pdf`](./patents/jaumes-1970-us3507027-centering-spoked-wheels.pdf) | Jaumes, E. US Patent 3,507,027, "Process of and machine for centering spoked wheels." Filed 26 Feb 1968, granted 21 Apr 1970. Scanned copy; the inventor's name is read from a poor scan. |
+| [`patents/buckley-1986-us4585046-wheel-truing-apparatus.pdf`](./patents/buckley-1986-us4585046-wheel-truing-apparatus.pdf) | Buckley, R.E. US Patent 4,585,046 A, "Apparatus for truing a spoked wheel." Priority 24 Oct 1984, granted 29 Apr 1986. Google Patents printout. |
+| [`patents/papadopoulos-1992-us5103414-method-for-trueing-spoked-wheels.pdf`](./patents/papadopoulos-1992-us5103414-method-for-trueing-spoked-wheels.pdf) | Papadopoulos, J.J.M. US Patent 5,103,414, "Method for trueing spoked wheels." Filed 23 Jan 1990, granted 7 Apr 1992. Assignee: Steel Search Foundation, Inc. Measures runout and tension all round the wheel, then uses each spoke's influence on the rim to work out every adjustment for a single-pass true. |
+| [`patents/wessels-2011-wo2011084052-automated-tensioning-machine.pdf`](./patents/wessels-2011-wo2011084052-automated-tensioning-machine.pdf) | Wessels, J.J. (inventor); Holland Mechanics B.V. (applicant). WO 2011/084052 A9, "Automated tensioning machine for spoke wheels." Filed 30 Dec 2010, published 14 Jul 2011 (corrected version). |
+
+The Papadopoulos patent's per-spoke "influence functions" are the same idea
+as the engine's per-spoke tension changes (`validation/spokes/`): how much
+each spoke moves the rim and the other spokes. It has not been compared
+with the engine.
 
 ## Cited by the tools, no PDF here
 

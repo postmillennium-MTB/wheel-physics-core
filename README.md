@@ -80,6 +80,13 @@ validation/validation_baseline_*.csv   Dated results of each validation run
 validation/spokes/         Per-spoke output check (spoke ring, load envelope, torque)
 validation/insights/       Check of the INSIGHTS-tab outputs (wind-up stiffness and others)
 validation/strength/       2026-10-24 study behind the switch to discrete-spoke strength
+validation/29in-hub-check-2026-10-24/   One-off: all 30 hubs at 29", both tools vs Ford's library
+validation/tool-check-2026-10-24/       One-off: both live tools vs Ford's library, 380 builds
+validation/input-check-2026-11-10/      One-off: where each input comes from, and how much each moves results
+validation/simulator-check-2026-11-11/  One-off: engine vs Ford's public wheel simulator (bicyclewheel.info)
+papers/                    Matthew Ford's own published papers, cited (see its README)
+literature/                Wheel papers by other authors, plus the Bike Tech archive
+literature/patents/        Patents on wheel truing and tensioning machines (not used by the engine)
 .github/workflows/validate.yml   Runs the validation on every push, automatically
 ```
 
@@ -163,9 +170,13 @@ pure directions reproduce `F_rad` and `F_lat`. The same script also sweeps
 the load point across a whole lacing period in 32 steps: no build slackens
 a spoke sooner with the load between spokes than at a spoke, so loading at
 spoke points (as `F_lat`, `F_rad` and the envelope do) is the worst case.
-See `validation/spokes/spokes_baseline_2026-10-31.csv`. Adding the option
-left every existing output unchanged: `run.mjs` reproduces
-`validation_baseline_2026-10-25.csv` byte for byte.
+Latest run, 2026-11-11 (TK540 rim, sourced ERDs): all 120 builds pass, worst
+differences 3.4 × 10⁻¹⁴ (per-spoke tension change, relative) and
+3.6 × 10⁻¹³% (combined-load first slack); see
+`validation/spokes/spokes_baseline_2026-11-11.csv`. The figures above are
+from the first run, `spokes_baseline_2026-10-31.csv`, on the earlier
+placeholder rim. Adding the option left every existing output unchanged:
+`run.mjs` reproduced `validation_baseline_2026-10-25.csv` byte for byte.
 
 **Torque (pedal and brake)**, added 2026-11-07 for the Lab's TORSION tab:
 the per-spoke output also carries each spoke's tension change per newton
@@ -180,13 +191,14 @@ radial load (rider weight) at the same point. In the rigid-hub model it
 makes no difference whether the torque enters at the cassette or at the
 rotor. `reference_spokes.py` checks it against the library with the radial
 and tangential components applied together in one `F_ext` call, both
-torque directions, with and without a 60 kgf radial load. Current result,
+torque directions, with and without a 60 kgf radial load. First result,
 120 builds: tangential tension changes agree to a relative 5 × 10⁻¹⁴ and
 first-slack torque to 8 × 10⁻¹³%; the library's own lowest spoke tension
-at that torque is zero to 4 × 10⁻¹⁵ of the DS tension. See
-`validation/spokes/spokes_baseline_2026-11-07.csv`. `run.mjs`'s main
-outputs are unchanged (same numbers as `validation_baseline_2026-10-25.csv`;
-only hub names differ, from the 2026-11-07 rename).
+at that torque is zero to 4 × 10⁻¹⁵ of the DS tension. Those figures are
+from the first torque run, `validation/spokes/spokes_baseline_2026-11-07.csv`
+(placeholder rim); `run.mjs`'s main outputs were unchanged by it. Latest
+run, 2026-11-11 (TK540 rim, sourced ERDs): all 120 builds pass, first-slack
+torque within 6.6 × 10⁻¹³% (`spokes_baseline_2026-11-11.csv`).
 
 **Insight outputs**, added 2026-11-06 for the Lab's INSIGHTS and TORSION
 tabs, have their own check in `validation/insights/`: wind-up stiffness
@@ -257,22 +269,23 @@ Node on a server CPU, plus about 3 ms the first time a geometry is seen
 (the buckling eigenproblem; `T_c` does not depend on tension, so it is
 cached per geometry). Callers that sweep many builds should cache results.
 
-## How each tool should consume this
+## How each tool uses this
 
-The two tools have different build setups, so "point both tools at it"
-means something slightly different for each:
+The two tools have different build setups, so each takes the engine in a
+different way:
 
-- **MTB-wheel-lab** has a real build step (npm + esbuild). It should
-  `import { calc }` from this repo as a build-time dependency, so the
-  engine text is pulled in automatically and baked into its single
-  deployed `index.html` exactly as today — no hand-copying, no drift
-  possible between what's in this repo and what's deployed.
+- **MTB-wheel-lab** has a real build step (npm + esbuild). It imports
+  `calc` from this repo, pinned to a commit, as a build-time dependency, so
+  the engine text is baked into its single deployed `index.html` with no
+  hand-copying.
 - **wheel-comparison-widget2** is a hand-authored single file with no
-  build step. `js/engine.js` is written to also work as a plain,
-  non-module `<script src="...">` tag with no changes required on its
-  end — either loaded live from a pinned tag/commit on a file CDN, or
-  copied in and refreshed whenever this repo's engine changes, backstopped
-  by the CI check above catching any copy that goes stale.
+  build step. `js/engine.js` also works as a plain, non-module
+  `<script>`, so the widget keeps a pasted copy. That copy is checked by
+  the widget's own CI, not this repo's: `tools/check-core-sync.mjs` in
+  widget2 runs its copy and this repo's `main` side by side over every
+  hub and a grid of builds, on every change to the widget and weekly, and
+  fails on any difference. This repo's CI checks only `engine.js` itself
+  against Ford's library.
 
 Either way: **this repo's `js/engine.js` is the one to edit.** A copy of
 it living inside either tool's own repo is a copy, not a second source of
