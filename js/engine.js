@@ -464,12 +464,22 @@ function maxGenEig(Km, Kg, ix) {
  * firstSlackCombined() below read it.
  *
  * hub: { ds, nds (center-to-flange, mm), pds, pnds (flange pitch dia, mm) }
- * Rim radius follows the validated convention R = ERD/2 + 11 mm (beam
- * centroid sits ~11 mm inboard of the nipple seat for a double-wall MTB rim).
+ * Rim radius: R = ERD/2 + RIM_CENTROID_OFFSET_M (3.5 mm), the radius at
+ * which Ford's model puts both the rim beam and the spoke ends. At the
+ * tools' 29" ERD of 605 mm that is 306 mm, the rim radius Ford's own wheel
+ * simulator uses for a 622 mm rim (bicyclewheel.info/wheel-simulator; see
+ * validation/simulator-check-2026-11-11/). His thesis research wheel, a
+ * 700C Sun-Ringle CR18, uses R = 304 mm, measured at the bottom of the rim
+ * section (Ford 2018, Appendix B, Table B.1). Until 2026-12-11 this was
+ * ERD/2 + 11 mm (313.5 mm at ERD 605), cited to "Ford §3.2"; that section
+ * is his acoustic test procedure and gives no such figure, and 313.5 mm
+ * lies outside the 311 mm bead-seat radius of a 29" rim, where a rim's
+ * centroid cannot be.
  */
+const RIM_CENTROID_OFFSET_M = 0.0035;   // [m] added to ERD/2; see calc() header
 function calc(erd_mm, hub, spkDS, spkNDS, tDS_kgf, EIL, EIR, GJ, EA_rim, Ns, N, opts) {
   const PI = Math.PI;
-  const R  = erd_mm / 2 / 1000 + 0.011;     // rim centroid radius [m]
+  const R  = erd_mm / 2 / 1000 + RIM_CENTROID_OFFSET_M;  // rim radius [m]
   const nCross = 3;
 
   // ── Spoke geometry — Spoke.__init__ in bicycle_wheel.py ──────────────────

@@ -146,7 +146,7 @@ millimetres (see the second 29" figure below).
 | 29" | 605 | Tenet Coven AL rim, same page. Reserve 30\|XC lists 599 mm for 29" ([product page](https://reservewheels.com/products/30-xc)); 6 mm moves F_lat about 1.3% and lateral stiffness about 3% (`validation/input-check-2026-11-10/`) |
 | 32" | 649 | Reserve 30\|XC 32" ([product page](https://reservewheels.com/products/30-xc), "32\" ERD 649mm") |
 
-The rim radius the engine uses is ERD/2 + 11 mm (below). Until 2026-11-11 the
+The rim radius the engine uses is ERD/2 + 3.5 mm (below; 306 mm at 29"). Until 2026-11-11 the
 values were 534 / 559 / 600 / 667 mm, with no source recorded; the dated
 baselines up to 2026-11-10 were run on them.
 
@@ -238,9 +238,19 @@ npm test                      # build-link format and per-spoke sign conventions
 `engine.js`'s header comment documents the exact library call each metric
 corresponds to. In short: smeared (Smith–Pippard) spokes, no spoke offset,
 no shear-center offset, no warping stiffness, N=24 harmonic modes,
-3-cross lacing (fixed), and a rim centroid radius
-of `ERD/2 + 11mm` (Ford §3.2 — the beam centroid sits inboard of the
-nipple seat for a double-wall MTB rim). Lateral/radial *strength* (F_lat,
+3-cross lacing (fixed), and a rim radius
+of `ERD/2 + 3.5 mm`, which is 306 mm at the tools' 29" ERD of 605 mm: the
+radius Ford's own wheel simulator uses for a 622 mm rim
+(`validation/simulator-check-2026-11-11/`). His thesis research wheel, a
+700C Sun-Ringle CR18, uses R = 304 mm, measured at the bottom of the rim
+section (Ford 2018, Appendix B, Table B.1). Ford's model puts the spoke ends
+at this same radius. Until 2026-12-11 the engine used `ERD/2 + 11 mm`
+(313.5 mm at 29"), cited to "Ford §3.2"; that section is his acoustic test
+procedure and gives no such figure, and 313.5 mm lies outside a 29" rim's
+311 mm bead-seat radius. The change raised lateral stiffness about 8%,
+buckling tension about 5% and lateral strength about 3% on every hub, and
+left the 148 vs 157 differences as they were. The dated validation folders
+from before that day record runs made with 11 mm. Lateral/radial *strength* (F_lat,
 F_rad — the point load at which the first spoke reaches zero pre-tension)
 are **not** library outputs. They are computed with the library's
 fully-discrete-spoke `ModeMatrix` (lateral and radial coupled), so each

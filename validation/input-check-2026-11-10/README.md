@@ -33,6 +33,9 @@ core #24, Lab #35 and widget2 #21. This folder traces every other input.
 | Rim EA | 7.2 MN | Derived the way Ford's wheel-app does it (E·m / (2πrρ), alloy 69 GPa, 2700 kg/m³, 550 g). The library lists no EA. Effect of 5–8 MN: under 0.7% on every output (`sensitivity.csv`). |
 | Spoke Young's modulus | 210 GPa | Sourced: Ford's stainless steel preset (`helpers.py` `SPK_MATLS`). |
 | Rim radius from ERD | ERD/2 + 11 mm | Sourced: Ford §3.2, as recorded in the engine header. |
+
+*Correction, 2026-12-11:* the 11 mm was not in Ford §3.2 (his acoustic test procedure). The engine now uses ERD/2 + 3.5 mm, 306 mm at 29", matching Ford's simulator; see the main README, "Model settings". This check's figures were run with 11 mm.
+
 | Mode count | 24 | Sourced: Ford's `SIM_OPTS_NMODES`. |
 | Spoke diameter | 2.0 mm DS and NDS | A default, not a measurement. Real builds use 1.8–2.0 mm; effect in `sensitivity.csv`. |
 | Spoke tension | 120 kgf DS (slider) | A user setting, not a fact about a wheel. |
