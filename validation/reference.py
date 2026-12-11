@@ -66,7 +66,7 @@ N_MODES = 24
 
 
 def build_wheel(hub, rim_constants, erd_mm, n_spokes, t_ds_kgf):
-    R = erd_mm / 2 / 1000 + 0.011  # rim centroid radius, matches engine.js
+    R = erd_mm / 2 / 1000 + 0.0035  # rim radius, matches engine.js RIM_CENTROID_OFFSET_M
     E, G = 69e9, 26e9              # arbitrary split; only E*I / G*J products matter
     rim = Rim.general(
         radius=R,
