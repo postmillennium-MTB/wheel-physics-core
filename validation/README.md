@@ -26,7 +26,7 @@ A **tool accuracy** check is a formulas check run on the tools' own builds.
 | [`strength/`](strength/) | 2026-10-24 | Strength model | Pass vs Ford; discrete vs smeared differences documented |
 | [`input-check-2026-11-10/`](input-check-2026-11-10/) | 2026-11-10 | Inputs | Rim was the only large error (fixed); ERD unsourced until 2026-11-11 (now sourced, see main README) |
 | [`simulator-check-2026-11-11/`](simulator-check-2026-11-11/) | 2026-11-11 | Tool accuracy (vs Ford's live simulator) | Matches at the simulator's 306 mm rim radius; radial stiffness differs by a coupling setting; strength figures are different quantities |
-| [`tool-check-2026-12-14/`](tool-check-2026-12-14/) | 2026-12-14 | Tool accuracy | Pass: 1,280/1,280 builds in both tools, worst 9.6e-10% (discrete T_c); pages match; some README figures out of date (listed) |
+| [`tool-check-2026-12-14/`](tool-check-2026-12-14/) | 2026-12-14 | Tool accuracy | Pass: 1,280/1,280 builds in both tools, worst 9.6e-10% (discrete T_c); pages match; README figures out of date (listed, since fixed). Re-run the same day after the widget's 32″ default moved to 120 kgf: identical |
 
 The two 2026-10-24 tool checks and `strength/` ran on the placeholder rim
 (50 / 150 / 22 N·m²); their pass/fail results hold, their absolute strength
