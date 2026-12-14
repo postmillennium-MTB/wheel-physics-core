@@ -19,7 +19,7 @@ corrected rim radius (R = ERD/2 + 3.5 mm, core 4aff90a, 2026-12-11).
 | Engine commit | `js/engine.js` at 4aff90a, as imported by the Lab and as pasted into the widget |
 | Ford's code commit | bike-wheel-calc 6fc380c |
 | Verdict | Pass: 1,280/1,280 builds in both tools, worst difference from Ford 9.6e-10% (discrete T_c), every other output below 4e-13%. The two tools agree with each other exactly. Both default pages show Ford's numbers. Some README figures are out of date (listed under Results: READMEs); they are text, not what the tools compute. |
-| Re-run | See "Method" |
+| Re-run | Re-run the same day after the widget's 32″ default moved from 100 to 120 kgf: identical results (see "Re-run after the 32″ default change"). To repeat it, see "Method". |
 
 ## Versions tested
 
@@ -177,7 +177,7 @@ The figures each README quotes as engine output were recomputed
 - Lab: the default build (F_lat 43.9 / 52.5 kgf, K_lat 130.2 / 161.8 N/mm,
   F_rad 214 / 228 kgf) and the ratio-by-wheel-size table.
 
-These are out of date. Most date from before the 2026-11-10 rim change or
+These were out of date when this check first ran; all but the `physics.js` comment were fixed the same day (widget PR #30 and #31, Lab PR #50). Most date from before the 2026-11-10 rim change or
 the 2026-12-11 rim-radius correction; the tools themselves compute the
 current values.
 
@@ -192,6 +192,45 @@ current values.
 | Lab, "The tension slider's ticks" | peaks at 246 kgf (148) and 283 kgf (157) | 247 and 286 kgf, the values the page's caption shows |
 | Lab, "The SYMMETRY tab's tension" | a centred wheel at the slider value would sit at 40% of buckling | 38% at the default 120 kgf |
 | Lab, `src/physics.js` comment on `peakLateralTension` | peak at about 0.7 T_c | 0.64 for the default pair; the README's "nearer 0.65" is right |
+
+## Re-run after the 32″ default change
+
+Re-run on 2026-12-14, after widget PR #31 changed the widget's default
+DS tension at 32″ from 100 to 120 kgf (`defaultTensionFor` now returns
+120 at every size), and after the README fixes in widget PR #30 and Lab
+PR #50.
+
+| | |
+| --- | --- |
+| Lab | MTB-wheel-lab `main` 67dbd43. Only `README.md` changed since 7f7f5e2. `npm ci && npm run test:all`: 42 tests and the smoke test pass; the rebuilt `index.html` is identical to the committed one. |
+| Widget | wheel-comparison-widget2 `main` 3fa25f3. `index.html` changed only in `defaultTensionFor` and its comment; `tools/check-core-sync.mjs` passes (780 builds, 0 differences). |
+| Engine | 4aff90a, unchanged. This repo at 6aa7a77. |
+| Ford's code | bike-wheel-calc 6fc380c, unchanged. |
+
+Results:
+
+- Inputs: `extract_tools.mjs` found the same 30 hubs, rim and ERDs in both
+  tools; `hub_catalogue.json` and `cases.json` came out byte-identical.
+- Engine: all 1,280 builds pass in both tools. `accuracy_1280_builds.csv`,
+  `accuracy_29in_by_hub.csv` and `summary.json` came out byte-identical
+  to the first run, so every figure in "Results: engine" stands. The two
+  tools still agree with each other exactly.
+- README figures: `readme_figures.json` came out byte-identical.
+- Core checks: `run.mjs` 120 rows, worst 1.7e-10%, identical to
+  `validation_baseline_2026-12-11.csv`; `spokes/` identical to its
+  2026-12-11 baseline; `insights/` 1,740 comparisons, worst 1.7e-13%;
+  `npm test` 27 pass.
+- Pages (jsdom): the default 29″ builds show the same numbers as in
+  "Results: what the pages show". With both widget wheels set to 32″,
+  both DS tension menus move to 120 kgf and the cards show F_lat 39.8
+  kgf (CK Centerlock 148x12) and 47.9 kgf (CK Centerlock 157x12), 20.2%
+  apart, at 32″, 32H, 120 kgf. No script errors other than jsdom's
+  missing canvas.
+
+One thing on the page was out of date: the note under both widget DS
+tension menus still read "Defaults to 100 at 32″ (lower buckling margin
+at that size), 120 otherwise". Widget PR #32 changes it to say 120 kgf at
+every size. It is text only; the menus already default to 120.
 
 ## Not covered
 
