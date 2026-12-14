@@ -9,6 +9,37 @@ checked is Ford's; this folder only records whether the tools reproduce it.
 It repeats the two 2026-10-24 tool checks on the measured rim and the
 corrected rim radius (R = ERD/2 + 3.5 mm, core 4aff90a, 2026-12-11).
 
+## In plain words
+
+**What was checked.** The Wheel Strength Lab and the 148 vs 157 comparison
+widget both work out wheel stiffness and strength with Matthew Ford's
+method, rewritten in JavaScript so it runs in a web page. This check asks
+one question: does that rewrite give the same answers as Ford's own
+program?
+
+**How.** 1,280 different wheels (all 30 hubs, four wheel sizes, 28 to 36
+spokes, a range of spoke tensions and spoke gauges) were run through both
+tools and through Ford's program. For each wheel the answers were
+compared: stiffness, strength (the sideways or downward load at which the
+first spoke goes slack), the tension at which the wheel would buckle, how
+evenly the two sides share tension, and the spoke bracing angles.
+
+**Result.** Every one of the 1,280 wheels came out the same in both tools
+as in Ford's program. The largest difference anywhere was about one
+billionth of a percent, which is computer rounding and far too small to
+show on a page that prints one decimal place. The two tools agree with
+each other exactly, and the numbers on their pages are the ones the math
+produces. A second run, after the widget's 32″ default tension changed
+from 100 to 120 kgf, gave identical results.
+
+**What this does not cover.** It checks the math, not the inputs: whether
+the hub measurements and rim data are right is covered in
+`../input-check-2026-11-10/`. It also does not test how closely Ford's
+model matches real wheels on the trail.
+
+**Reading the tables below.** Differences are written like `9.6e-10`,
+which means 9.6 × 10⁻¹⁰ percent, or 0.00000000096%.
+
 ## At a glance
 
 | | |
