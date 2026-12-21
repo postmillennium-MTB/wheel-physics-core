@@ -1,0 +1,71 @@
+{
+ "ck148_tools": {
+  "F_lat": 43.92,
+  "K_lat": 130.2,
+  "F_rad": 213.7,
+  "ratio": 66.39,
+  "T_pct_of_Tc": 31.3
+ },
+ "h7": {
+  "hub": "h7 CK Centerlock 157x12",
+  "source": "chrisking.com/products/superboost-centerlock-rear",
+  "tools": {
+   "F_lat": 52.52,
+   "K_lat": 161.8,
+   "F_rad": 228.1,
+   "ratio": 71.78,
+   "T_pct_of_Tc": 26.5
+  },
+  "doc": {
+   "F_lat": 50.5,
+   "K_lat": 172.2,
+   "F_rad": 217.6,
+   "ratio": 67.51,
+   "T_pct_of_Tc": 24.7
+  }
+ },
+ "h12": {
+  "hub": "h12 I9 Hydra Centerlock 148x12",
+  "source": "industrynine.com/documents/hydra2_cl_rear.pdf (Hydra2)",
+  "tools": {
+   "F_lat": 42.54,
+   "K_lat": 141.5,
+   "F_rad": 202.5,
+   "ratio": 62.21,
+   "T_pct_of_Tc": 28.8
+  },
+  "doc": {
+   "F_lat": 43.17,
+   "K_lat": 136.9,
+   "F_rad": 206.5,
+   "ratio": 63.92,
+   "T_pct_of_Tc": 29.8
+  }
+ },
+ "h13": {
+  "hub": "h13 I9 Hydra Centerlock 157x12",
+  "source": "industrynine.com/documents/hydra2_cl_rear.pdf (Hydra2)",
+  "tools": {
+   "F_lat": 49.13,
+   "K_lat": 171.2,
+   "F_rad": 212.7,
+   "ratio": 65.87,
+   "T_pct_of_Tc": 24.7
+  },
+  "doc": {
+   "F_lat": 49.83,
+   "K_lat": 166.4,
+   "F_rad": 216.5,
+   "ratio": 67.51,
+   "T_pct_of_Tc": 25.4
+  }
+ },
+ "default_pair_lead_pct": {
+  "tools": 19.6,
+  "ck_page": 15
+ },
+ "default_pair_stiffer_pct": {
+  "tools": 24.3,
+  "ck_page": 32.3
+ }
+}
