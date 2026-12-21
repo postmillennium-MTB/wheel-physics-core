@@ -18,8 +18,8 @@ A **tool accuracy** check is a formulas check run on the tools' own builds.
 
 | Check | Date | Type | Verdict |
 |---|---|---|---|
-| Core check: `reference.py` + `run.mjs`, baselines `validation_baseline_*.csv` (see the main README's Validation section; also `npm test`) | per baseline, latest 2026-12-11 (re-run 2026-12-14 and 2026-12-21, identical) | Formulas | Pass: 120 hub-setup rows, worst 1.7e-10% (discrete T_c) |
-| [`spokes/`](spokes/) | 2026-12-11 baseline (re-run 2026-12-14 and 2026-12-21, identical) | Formulas | Pass |
+| Core check: `reference.py` + `run.mjs`, baselines `validation_baseline_*.csv` (see the main README's Validation section; also `npm test`) | per baseline, latest 2026-12-21 (CK Centerlock 157x12 moved to Chris King's published dimensions; the 2026-12-11 baseline re-ran identically on 2026-12-14 and earlier on 2026-12-21) | Formulas | Pass: 120 hub-setup rows, worst 1.7e-10% (discrete T_c) |
+| [`spokes/`](spokes/) | 2026-12-21 baseline (after the CK Centerlock 157x12 change; the 2026-12-11 one re-ran identically on 2026-12-14) | Formulas | Pass |
 | [`insights/`](insights/) | 2026-12-21 re-run | Formulas | Pass: 1,740 comparisons, worst 1.7e-13% |
 | [`tool-check-2026-10-24/`](tool-check-2026-10-24/) | 2026-10-24 | Tool accuracy | Pass on 380 builds; page issues listed |
 | [`29in-hub-check-2026-10-24/`](29in-hub-check-2026-10-24/) | 2026-10-24 | Tool accuracy | Pass: 900/900 builds |

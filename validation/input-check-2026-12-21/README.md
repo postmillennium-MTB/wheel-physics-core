@@ -123,3 +123,14 @@ the stronger hub of the pair.
 - Ford's rim stiffness library rows, and the simulator's 306 mm radius,
   were not re-read (both are filled in by script on his site).
 - Hope, e*thirteen, KOM, DT Swiss and DMR 148 documents were not re-read.
+
+## Follow-up, 2026-12-21
+
+Jon chose to move the CK Centerlock 157x12 to Chris King's published
+figures (DS 28.6, NDS 42.6 mm). `validation/hub_catalogue.json` now
+carries them, the core checks were re-run on it (new baselines
+`validation_baseline_2026-12-21.csv` and
+`spokes/spokes_baseline_2026-12-21.csv`, all rows pass, worst 1.68e-10%),
+and the Lab, the widget and the site's Lab copy take the same values in
+their own pull requests. The tool-check in `../tool-check-2026-12-21/`
+records the tools as they were before this change.
