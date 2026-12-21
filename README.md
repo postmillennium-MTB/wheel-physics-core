@@ -150,6 +150,16 @@ The rim radius the engine uses is ERD/2 + 3.5 mm (below; 306 mm at 29"). Until 2
 values were 534 / 559 / 600 / 667 mm, with no source recorded; the dated
 baselines up to 2026-11-10 were run on them.
 
+**Hub dimensions.** `validation/hub_catalogue.json` holds the same 30 hubs
+as both tools. 14 of them were read from manufacturer documents: KOM, Hope,
+DT Swiss, DMR, OneUp, e*thirteen (two each) and Chris King
+([Boost 148 Centerlock](https://chrisking.com/products/boost-centerlock-rear),
+[Super Boost 157 Centerlock](https://chrisking.com/products/superboost-centerlock-rear)).
+wheel-comparison-widget2's README lists every document with its link
+("Primary source documents"). The other 16 have no source file recorded.
+The CK Centerlock 157x12 moved to its Chris King page's figures on
+2026-12-21 (`validation/input-check-2026-12-21/`).
+
 This runs automatically on every push via GitHub Actions
 (`.github/workflows/validate.yml`) — not as a manual step someone has to
 remember. That automation is the actual fix for the drift problem this
