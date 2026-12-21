@@ -18,15 +18,17 @@ A **tool accuracy** check is a formulas check run on the tools' own builds.
 
 | Check | Date | Type | Verdict |
 |---|---|---|---|
-| Core check: `reference.py` + `run.mjs`, baselines `validation_baseline_*.csv` (see the main README's Validation section; also `npm test`) | per baseline, latest 2026-12-11 (re-run 2026-12-14, identical) | Formulas | Pass: 120 hub-setup rows, worst 1.7e-10% (discrete T_c) |
-| [`spokes/`](spokes/) | 2026-12-11 baseline (re-run 2026-12-14, identical) | Formulas | Pass |
-| [`insights/`](insights/) | 2026-12-14 re-run | Formulas | Pass: 1,740 comparisons, worst 1.7e-13% |
+| Core check: `reference.py` + `run.mjs`, baselines `validation_baseline_*.csv` (see the main README's Validation section; also `npm test`) | per baseline, latest 2026-12-21 (CK Centerlock 157x12 moved to Chris King's published dimensions; the 2026-12-11 baseline re-ran identically on 2026-12-14 and earlier on 2026-12-21) | Formulas | Pass: 120 hub-setup rows, worst 1.7e-10% (discrete T_c) |
+| [`spokes/`](spokes/) | 2026-12-21 baseline (after the CK Centerlock 157x12 change; the 2026-12-11 one re-ran identically on 2026-12-14) | Formulas | Pass |
+| [`insights/`](insights/) | 2026-12-21 re-run | Formulas | Pass: 1,740 comparisons, worst 1.7e-13% |
 | [`tool-check-2026-10-24/`](tool-check-2026-10-24/) | 2026-10-24 | Tool accuracy | Pass on 380 builds; page issues listed |
 | [`29in-hub-check-2026-10-24/`](29in-hub-check-2026-10-24/) | 2026-10-24 | Tool accuracy | Pass: 900/900 builds |
 | [`strength/`](strength/) | 2026-10-24 | Strength model | Pass vs Ford; discrete vs smeared differences documented |
 | [`input-check-2026-11-10/`](input-check-2026-11-10/) | 2026-11-10 | Inputs | Rim was the only large error (fixed); ERD unsourced until 2026-11-11 (now sourced, see main README) |
 | [`simulator-check-2026-11-11/`](simulator-check-2026-11-11/) | 2026-11-11 | Tool accuracy (vs Ford's live simulator) | Matches at the simulator's 306 mm rim radius; radial stiffness differs by a coupling setting; strength figures are different quantities |
 | [`tool-check-2026-12-14/`](tool-check-2026-12-14/) | 2026-12-14 | Tool accuracy | Pass: 1,280/1,280 builds in both tools, worst 9.6e-10% (discrete T_c); pages match; README figures out of date (listed, since fixed). Re-run the same day after the widget's 32″ default moved to 120 kgf: identical |
+| [`tool-check-2026-12-21/`](tool-check-2026-12-21/) | 2026-12-21 | Tool accuracy | Pass: 1,280/1,280 builds in both tools, byte-identical to 2026-12-14; site's Lab copy identical to the Lab; pages match; core checks identical to 2026-12-11 baselines |
+| [`input-check-2026-12-21/`](input-check-2026-12-21/) | 2026-12-21 | Inputs | Finding: CK Centerlock 157x12 differs from chrisking.com (NDS 40.3 vs 42.6 mm); with the published figures the default pair's F_lat lead is 15.0%, not 19.6%. Rim, spoke and model settings trace to Ford; 14 hubs undocumented |
 
 The two 2026-10-24 tool checks and `strength/` ran on the placeholder rim
 (50 / 150 / 22 N·m²); their pass/fail results hold, their absolute strength
