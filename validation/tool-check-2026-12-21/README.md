@@ -11,6 +11,16 @@ It repeats `../tool-check-2026-12-14/` with the same scripts and the same
 themselves (rim, ERDs, spokes, hub dimensions) are traced in the companion
 check, `../input-check-2026-12-21/`.
 
+> **Superseded later the same day.** This check ran before the CK
+> Centerlock 157x12 moved to Chris King's published flange offsets (DS 28.6,
+> NDS 42.6 mm; core #35, Lab #51, widget #33, all merged 2026-12-21). The
+> pass results stand; the default-pair figures below (52.5 kgf, +19.6%
+> lateral strength, K_lat 161.8 N/mm) describe the old CK 157 entry. Since
+> then the default pair is 43.9 / 50.5 kgf (+15.0%) and K_lat 130.2 / 172.2
+> N/mm (+32.3%). The same 1,280 builds re-run on 2026-12-22 with the
+> corrected entry still pass in both tools, worst 9.6e-10% (discrete T_c);
+> only the CK 157 row of `accuracy_29in_by_hub.csv` changes.
+
 ## In plain words
 
 **What was checked.** The Wheel Strength Lab and the 148 vs 157 comparison
