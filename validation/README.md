@@ -3,12 +3,16 @@
 Every check here compares `js/engine.js`, or the two tools built on it,
 with Matthew Ford's own code (`third-party/dashdotrobot/bike-wheel-calc`,
 Ford 2018, *Reinventing the Wheel*, PhD thesis, Northwestern University),
-or traces what is fed into it. The physics is Ford's.
+works the same wheels out a second way, or traces what is fed into it.
+The physics is Ford's.
 
-Two kinds of question get mixed up, so each check names its type:
+Three kinds of question get mixed up, so each check names its type:
 
 - **Formulas:** do the engine and Ford's code give the same answer for the
   same inputs? This says nothing about whether the inputs are right.
+- **Model:** does a calculation that shares neither Ford's code nor his method
+  give the same answer? A formulas check would miss a mistake the engine and
+  the library share.
 - **Inputs:** where does each number fed in come from? (The placeholder rim
   used until 2026-11-10 passed every formulas check.)
 
@@ -29,6 +33,9 @@ A **tool accuracy** check is a formulas check run on the tools' own builds.
 | [`tool-check-2026-12-14/`](tool-check-2026-12-14/) | 2026-12-14 | Tool accuracy | Pass: 1,280/1,280 builds in both tools, worst 9.6e-10% (discrete T_c); pages match; README figures out of date (listed, since fixed). Re-run the same day after the widget's 32″ default moved to 120 kgf: identical |
 | [`tool-check-2026-12-21/`](tool-check-2026-12-21/) | 2026-12-21 | Tool accuracy | Pass: 1,280/1,280 builds in both tools, byte-identical to 2026-12-14; site's Lab copy identical to the Lab; pages match; core checks identical to 2026-12-11 baselines |
 | [`input-check-2026-12-21/`](input-check-2026-12-21/) | 2026-12-21 | Inputs | Finding: CK Centerlock 157x12 differs from chrisking.com (NDS 40.3 vs 42.6 mm); with the published figures the default pair's F_lat lead is 15.0%, not 19.6%. Rim, spoke and model settings trace to Ford; 14 hubs undocumented |
+| [`tool-check-2026-12-22/`](tool-check-2026-12-22/) | 2026-12-22 | Tool accuracy | Pass: 1,280/1,280 builds in both tools (only the corrected CK Centerlock 157x12 changed since 2026-12-21); 2,160/2,160 numbers printed on the two pages match Ford's code; live addresses serve the tested files; Ford's live simulator agrees |
+| [`independent-check-2026-12-22/`](independent-check-2026-12-22/) | 2026-12-22 | Strength and stiffness model | Pass: a separate frame calculation, without Ford's code or method, agrees on 380/380 builds (lateral strength and lateral stiffness within 0.02%). Finding: a side mix-up in one minor term of the library's buckling tension, at most 0.24% |
+| [`input-check-2026-12-22/`](input-check-2026-12-22/) | 2026-12-22 | Inputs | Pass for every source that could be opened: rim, rim radius, ERDs and 11 hubs; 3 hubs not re-read; 16 hubs have no matching document on record |
 
 The two 2026-10-24 tool checks and `strength/` ran on the placeholder rim
 (50 / 150 / 22 N·m²); their pass/fail results hold, their absolute strength

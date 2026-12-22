@@ -87,6 +87,9 @@ validation/input-check-2026-11-10/      One-off: where each input comes from, an
 validation/simulator-check-2026-11-11/  One-off: engine vs Ford's public wheel simulator (bicyclewheel.info)
 validation/tool-check-2026-12-14/, -12-21/  One-off: both live tools vs Ford's library, 1,280 builds each
 validation/input-check-2026-12-21/      One-off: inputs traced to sources (Chris King 157 correction)
+validation/tool-check-2026-12-22/       One-off: the same 1,280 builds, every hub's printed numbers, and the live pages
+validation/independent-check-2026-12-22/  One-off: strength and stiffness by a separate method, without Ford's code
+validation/input-check-2026-12-22/      One-off: inputs re-read at their sources, including Ford's rim table
 papers/                    Matthew Ford's own published papers, cited (see its README)
 literature/                Wheel papers by other authors, plus the Bike Tech archive
 literature/patents/        Patents on wheel truing and tensioning machines (not used by the engine)
@@ -122,6 +125,14 @@ solver (`eigh`) on the same matrices, and `engine.js` agrees with `eigh` to
 about 10⁻¹²%. `run.mjs` allows 10⁻⁷% for that one metric. See
 `validation/validation_baseline_2026-12-21.csv` for the full row-by-row
 comparison, and `validation/README.md` for every dated check.
+
+**A second method.** The checks above compare the engine with Ford's library,
+so they could not show a mistake the two share. In
+`validation/independent-check-2026-12-22/` the same wheels are worked out as
+an ordinary beam-and-rod frame, with none of Ford's code or method: over 380
+builds lateral strength and lateral stiffness agree within 0.02%, radial
+strength within 0.3% and radial stiffness within 0.8%, and the gaps shrink to
+about 0.01% or less when the engine's 24 rim modes are raised to 96.
 
 **The rim the checks use** (`rim_constants` in `hub_catalogue.json`) is the
 one both tools use for every build: the DT Swiss TK540 as measured by
