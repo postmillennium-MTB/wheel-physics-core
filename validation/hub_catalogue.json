@@ -76,8 +76,8 @@
    "std": 148,
    "ds": 25,
    "nds": 38,
-   "pds": 56,
-   "pnds": 50
+   "pds": 50,
+   "pnds": 56
   },
   {
    "name": "h20 Hadley 148x12",
@@ -178,7 +178,7 @@
   {
    "name": "h13 I9 Hydra Centerlock 157x12",
    "std": 157,
-   "ds": 28,
+   "ds": 29,
    "nds": 43,
    "pds": 60,
    "pnds": 49
@@ -196,8 +196,8 @@
    "std": 157,
    "ds": 29.5,
    "nds": 42.5,
-   "pds": 56,
-   "pnds": 50
+   "pds": 50,
+   "pnds": 56
   },
   {
    "name": "h19 Hadley 157x12",

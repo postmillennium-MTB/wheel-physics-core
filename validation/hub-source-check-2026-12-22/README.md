@@ -25,7 +25,10 @@ differ:
 
 The Industry Nine figure is worth 4.6% in lateral strength and 1.7% in lateral
 stiffness on that one hub. The Erase swap is worth less than 1% on either.
-Nothing was changed in the tools.
+
+All three have since been corrected to the makers' figures, in
+`../hub_catalogue.json` and in both tools. "The tools" below means the values
+as they stood before that.
 
 ## At a glance
 
@@ -36,7 +39,7 @@ Nothing was changed in the tools.
 | Rim used | Measured DT Swiss TK540 (260 / 211 / 75 N·m², EA 7.2 MN) |
 | Engine commit | `js/engine.js` at 0a635b0 (this repo at f9dbac0) |
 | Ford's code commit | bike-wheel-calc 6fc380c |
-| Verdict | Source found for 16 of 16: 14 from the maker, 2 (Hadley) from a dealer's listing. 13 match exactly; 3 differ (I9 Hydra Centerlock 157x12, both Erase MTB IS V2) |
+| Verdict | Source found for 16 of 16: 14 from the maker, 2 (Hadley) from a dealer's listing. 13 match exactly; 3 differed and have since been corrected (I9 Hydra Centerlock 157x12, both Erase MTB IS V2) |
 | Re-run | `node compare_sources.mjs` (compares `hub_sources.csv` with the tools' values, writes `summary.json`) |
 
 ## Versions tested

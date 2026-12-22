@@ -118,13 +118,13 @@ more than floating-point noise:
   builds it from the library's own `ModeMatrix` (fully-discrete spokes,
   lateral/radial coupled) and `Spoke.calc_tension_change`.
 
-**Current result (2026-12-21): all 120 hub-setup rows pass.** Every metric
+**Current result (2026-12-22): all 120 hub-setup rows pass.** Every metric
 agrees to within 3.9 × 10⁻¹³%, except discrete `T_c` at 1.7 × 10⁻¹⁰% (and
 `F_taco`, which uses it, at 7.7 × 10⁻¹¹%): the library function solves that
 eigenproblem with scipy's general `eig()`, which scatters from a symmetric
 solver (`eigh`) on the same matrices, and `engine.js` agrees with `eigh` to
 about 10⁻¹²%. `run.mjs` allows 10⁻⁷% for that one metric. See
-`validation/validation_baseline_2026-12-21.csv` for the full row-by-row
+`validation/validation_baseline_2026-12-22.csv` for the full row-by-row
 comparison, and `validation/README.md` for every dated check.
 
 **A second method.** The checks above compare the engine with Ford's library,
@@ -173,11 +173,11 @@ DT Swiss, DMR, OneUp, e*thirteen (two each) and Chris King
 wheel-comparison-widget2's README lists every document with its link
 ("Primary source documents"). The other 16 are listed with their links in
 `validation/hub-source-check-2026-12-22/`: 14 come from the maker and the two
-Hadley hubs from a dealer's listing. 13 of the 16 match. The I9 Hydra
-Centerlock 157x12 (drive-side offset 28 mm here, 29 on the maker's sheet) and
-the two Erase hubs (flange diameters on opposite sides) do not.
+Hadley hubs from a dealer's listing. Every hub now matches its source as read;
+the DMR Zone 148 and the two DT Swiss hubs were not re-read in December 2026.
 The CK Centerlock 157x12 moved to its Chris King page's figures on
-2026-12-21 (`validation/input-check-2026-12-21/`).
+2026-12-21 (`validation/input-check-2026-12-21/`), and the I9 Hydra Centerlock
+157x12 and both Erase MTB IS V2 hubs to their makers' sheets on 2026-12-22.
 
 This runs automatically on every push to `main` and every pull request via
 GitHub Actions (`.github/workflows/validate.yml`) — not as a manual step
@@ -193,10 +193,10 @@ rim with `ModeMatrix.F_ext` at each of the four load points of one lacing
 period and reads every spoke's change with `Spoke.calc_tension_change`;
 it also applies a sideways and a straight-down load together, in one
 `F_ext` call, at 13 angles. `run_spokes.mjs` compares all of it with the
-engine. Current result (2026-12-21), 120 builds: all pass; every spoke's
+engine. Current result (2026-12-22), 120 builds: all pass; every spoke's
 tension change agrees to a relative 3.3 × 10⁻¹⁴, combined-load first slack
 to 3.6 × 10⁻¹³%, and the pure directions reproduce `F_rad` and `F_lat` (see
-`validation/spokes/spokes_baseline_2026-12-21.csv`). The same script also
+`validation/spokes/spokes_baseline_2026-12-22.csv`). The same script also
 sweeps the load point across a whole lacing period in 32 steps: no build
 slackens a spoke sooner with the load between spokes than at a spoke, so
 loading at spoke points (as `F_lat`, `F_rad` and the envelope do) is the
@@ -216,7 +216,7 @@ makes no difference whether the torque enters at the cassette or at the
 rotor. `reference_spokes.py` checks it against the library with the radial
 and tangential components applied together in one `F_ext` call, both
 torque directions, with and without a 60 kgf radial load. Current result
-(2026-12-21), 120 builds: all pass; first-slack torque agrees to
+(2026-12-22), 120 builds: all pass; first-slack torque agrees to
 7.1 × 10⁻¹³%, and the library's own lowest spoke tension at that torque is
 zero to 4 × 10⁻¹⁵ of the DS tension.
 
@@ -227,8 +227,8 @@ tabs, have their own check in `validation/insights/`: wind-up stiffness
 length (`nSP_rad`, `nSP_lat`), lateral stiffness across spoke tension
 (tension softening), and the smeared buckling tension of each buckling shape
 n = 2..6 (`T_c_modes`). `reference_insights.py` computes them with the
-library and `run_insights.mjs` compares. Current result (2026-12-21): 1,740
-comparisons, worst difference 1.7 × 10⁻¹³%. `validation/insights/README.md`
+library and `run_insights.mjs` compares. Current result (2026-12-22): 1,740
+comparisons, worst difference 1.8 × 10⁻¹³%. `validation/insights/README.md`
 lists the source of each output and two gaps in the library that the
 reference script fills.
 
