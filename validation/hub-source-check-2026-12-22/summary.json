@@ -1,0 +1,162 @@
+{
+ "hubs": 16,
+ "match": 13,
+ "differ": [
+  {
+   "hub": "h13 I9 Hydra Centerlock 157x12",
+   "dims": {
+    "ds": {
+     "tools": 28,
+     "document": 29
+    }
+   },
+   "strength": {
+    "F_lat": {
+     "tools": 49.13,
+     "document": 51.38,
+     "change_pct": 4.58
+    },
+    "F_rad": {
+     "tools": 212.69,
+     "document": 218.66,
+     "change_pct": 2.81
+    }
+   },
+   "stiffness": {
+    "K_lat": {
+     "tools": 171.2,
+     "document": 174.1,
+     "change_pct": 1.7
+    },
+    "K_rad": {
+     "tools": 5230.16,
+     "document": 5228.32,
+     "change_pct": -0.04
+    },
+    "K_tor": {
+     "tools": 962.74,
+     "document": 964.45,
+     "change_pct": 0.18
+    }
+   },
+   "balance_pct": {
+    "tools": 65.9,
+    "document": 68.2
+   }
+  },
+  {
+   "hub": "h17 Erase MTB IS V2 148x12",
+   "dims": {
+    "pnds": {
+     "tools": 50,
+     "document": 56
+    },
+    "pds": {
+     "tools": 56,
+     "document": 50
+    }
+   },
+   "strength": {
+    "F_lat": {
+     "tools": 45.26,
+     "document": 45,
+     "change_pct": -0.58
+    },
+    "F_rad": {
+     "tools": 213.43,
+     "document": 213.42,
+     "change_pct": -0.01
+    }
+   },
+   "stiffness": {
+    "K_lat": {
+     "tools": 139.39,
+     "document": 139.86,
+     "change_pct": 0.33
+    },
+    "K_rad": {
+     "tools": 5246.55,
+     "document": 5246.33,
+     "change_pct": 0
+    },
+    "K_tor": {
+     "tools": 916.7,
+     "document": 915.06,
+     "change_pct": -0.18
+    }
+   },
+   "balance_pct": {
+    "tools": 66.3,
+    "document": 65.9
+   }
+  },
+  {
+   "hub": "h18 Erase MTB IS V2 157x12",
+   "dims": {
+    "pnds": {
+     "tools": 50,
+     "document": 56
+    },
+    "pds": {
+     "tools": 56,
+     "document": 50
+    }
+   },
+   "strength": {
+    "F_lat": {
+     "tools": 52.7,
+     "document": 52.39,
+     "change_pct": -0.59
+    },
+    "F_rad": {
+     "tools": 223.63,
+     "document": 223.61,
+     "change_pct": -0.01
+    }
+   },
+   "stiffness": {
+    "K_lat": {
+     "tools": 173.05,
+     "document": 173.56,
+     "change_pct": 0.29
+    },
+    "K_rad": {
+     "tools": 5227.15,
+     "document": 5226.91,
+     "change_pct": 0
+    },
+    "K_tor": {
+     "tools": 916.24,
+     "document": 914.43,
+     "change_pct": -0.2
+    }
+   },
+   "balance_pct": {
+    "tools": 70,
+    "document": 69.6
+   }
+  }
+ ],
+ "lead_157_over_148_pct": {
+  "I9 Hydra Centerlock": {
+   "F_lat": {
+    "tools": 15.5,
+    "document": 20.8
+   },
+   "K_lat": {
+    "tools": 21,
+    "document": 23
+   }
+  },
+  "Erase MTB IS V2": {
+   "F_lat": {
+    "tools": 16.4,
+    "document": 16.4
+   },
+   "K_lat": {
+    "tools": 24.1,
+    "document": 24.1
+   }
+  }
+ }
+}

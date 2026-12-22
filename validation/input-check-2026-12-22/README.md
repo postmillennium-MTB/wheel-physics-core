@@ -8,6 +8,9 @@ formula checks of the same day (`../tool-check-2026-12-22/`,
 right. This one repeats `../input-check-2026-12-21/` and, with a real browser
 available this time, reads the sources that check could not open.
 
+> **Update, later the same day:** sources were then found for all 16 hubs
+> listed below as having none. See `../hub-source-check-2026-12-22/`.
+
 ## In plain words
 
 **What was checked.** Where each number the tools feed into the calculation

@@ -22,9 +22,9 @@ A **tool accuracy** check is a formulas check run on the tools' own builds.
 
 | Check | Date | Type | Verdict |
 |---|---|---|---|
-| Core check: `reference.py` + `run.mjs`, baselines `validation_baseline_*.csv` (see the main README's Validation section; also `npm test`) | per baseline, latest 2026-12-21 (CK Centerlock 157x12 moved to Chris King's published dimensions; the 2026-12-11 baseline re-ran identically on 2026-12-14 and earlier on 2026-12-21) | Formulas | Pass: 120 hub-setup rows, worst 1.7e-10% (discrete T_c) |
-| [`spokes/`](spokes/) | 2026-12-21 baseline (after the CK Centerlock 157x12 change; the 2026-12-11 one re-ran identically on 2026-12-14) | Formulas | Pass |
-| [`insights/`](insights/) | 2026-12-21 re-run | Formulas | Pass: 1,740 comparisons, worst 1.7e-13% |
+| Core check: `reference.py` + `run.mjs`, baselines `validation_baseline_*.csv` (see the main README's Validation section; also `npm test`) | per baseline, latest 2026-12-22 (I9 Hydra Centerlock 157x12 and both Erase MTB IS V2 hubs moved to their makers' published dimensions; the 2026-12-21 baseline re-ran identically earlier that day) | Formulas | Pass: 120 hub-setup rows, worst 1.7e-10% (discrete T_c) |
+| [`spokes/`](spokes/) | 2026-12-22 baseline (after the I9 Hydra Centerlock 157x12 and Erase changes; the 2026-12-21 one re-ran identically earlier that day) | Formulas | Pass |
+| [`insights/`](insights/) | 2026-12-22 re-run | Formulas | Pass: 1,740 comparisons, worst 1.8e-13% |
 | [`tool-check-2026-10-24/`](tool-check-2026-10-24/) | 2026-10-24 | Tool accuracy | Pass on 380 builds; page issues listed |
 | [`29in-hub-check-2026-10-24/`](29in-hub-check-2026-10-24/) | 2026-10-24 | Tool accuracy | Pass: 900/900 builds |
 | [`strength/`](strength/) | 2026-10-24 | Strength model | Pass vs Ford; discrete vs smeared differences documented |
@@ -35,7 +35,8 @@ A **tool accuracy** check is a formulas check run on the tools' own builds.
 | [`input-check-2026-12-21/`](input-check-2026-12-21/) | 2026-12-21 | Inputs | Finding: CK Centerlock 157x12 differs from chrisking.com (NDS 40.3 vs 42.6 mm); with the published figures the default pair's F_lat lead is 15.0%, not 19.6%. Rim, spoke and model settings trace to Ford; 14 hubs undocumented |
 | [`tool-check-2026-12-22/`](tool-check-2026-12-22/) | 2026-12-22 | Tool accuracy | Pass: 1,280/1,280 builds in both tools (only the corrected CK Centerlock 157x12 changed since 2026-12-21); 2,160/2,160 numbers printed on the two pages match Ford's code; live addresses serve the tested files; Ford's live simulator agrees |
 | [`independent-check-2026-12-22/`](independent-check-2026-12-22/) | 2026-12-22 | Strength and stiffness model | Pass: a separate frame calculation, without Ford's code or method, agrees on 380/380 builds (lateral strength and lateral stiffness within 0.02%). Finding: a side mix-up in one minor term of the library's buckling tension, at most 0.24% |
-| [`input-check-2026-12-22/`](input-check-2026-12-22/) | 2026-12-22 | Inputs | Pass for every source that could be opened: rim, rim radius, ERDs and 11 hubs; 3 hubs not re-read; 16 hubs have no matching document on record |
+| [`input-check-2026-12-22/`](input-check-2026-12-22/) | 2026-12-22 | Inputs | Pass for every source that could be opened: rim, rim radius, ERDs and 11 hubs; 3 hubs not re-read; 16 hubs had no matching document on record (found later the same day, next row) |
+| [`hub-source-check-2026-12-22/`](hub-source-check-2026-12-22/) | 2026-12-22 | Inputs | Published source found for all 16 hubs that had none; 13 matched exactly. Findings, all since corrected: I9 Hydra Centerlock 157x12 drive-side offset was 28 mm in the tools, 29 on the maker's sheet (+4.6% lateral strength, +1.7% lateral stiffness); both Erase hubs had their flange diameters swapped side to side (under 1%) |
 
 The two 2026-10-24 tool checks and `strength/` ran on the placeholder rim
 (50 / 150 / 22 N·m²); their pass/fail results hold, their absolute strength
