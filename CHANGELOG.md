@@ -13,5 +13,9 @@ thesis, Northwestern). Newest first. Dated check results live under
   (`validation/tool-check-2026-12-22/`), strength and stiffness by a separate
   method (`validation/independent-check-2026-12-22/`), inputs re-read at their
   sources (`validation/input-check-2026-12-22/`).
+- Published sources found for the 16 hubs that had none on record
+  (`validation/hub-source-check-2026-12-22/`). 13 match; the I9 Hydra
+  Centerlock 157x12 and both Erase MTB IS V2 hubs differ. No hub values
+  changed.
 - Corrected the count of Ford repositories with no declared license (five,
   not four), and updated the README to the 2026-12-21 validation results.

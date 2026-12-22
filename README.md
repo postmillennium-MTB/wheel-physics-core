@@ -90,6 +90,7 @@ validation/input-check-2026-12-21/      One-off: inputs traced to sources (Chris
 validation/tool-check-2026-12-22/       One-off: the same 1,280 builds, every hub's printed numbers, and the live pages
 validation/independent-check-2026-12-22/  One-off: strength and stiffness by a separate method, without Ford's code
 validation/input-check-2026-12-22/      One-off: inputs re-read at their sources, including Ford's rim table
+validation/hub-source-check-2026-12-22/  One-off: published sources for the 16 hubs that had none on record
 papers/                    Matthew Ford's own published papers, cited (see its README)
 literature/                Wheel papers by other authors, plus the Bike Tech archive
 literature/patents/        Patents on wheel truing and tensioning machines (not used by the engine)
@@ -170,7 +171,11 @@ DT Swiss, DMR, OneUp, e*thirteen (two each) and Chris King
 ([Boost 148 Centerlock](https://chrisking.com/products/boost-centerlock-rear),
 [Super Boost 157 Centerlock](https://chrisking.com/products/superboost-centerlock-rear)).
 wheel-comparison-widget2's README lists every document with its link
-("Primary source documents"). The other 16 have no source file recorded.
+("Primary source documents"). The other 16 are listed with their links in
+`validation/hub-source-check-2026-12-22/`: 14 come from the maker and the two
+Hadley hubs from a dealer's listing. 13 of the 16 match. The I9 Hydra
+Centerlock 157x12 (drive-side offset 28 mm here, 29 on the maker's sheet) and
+the two Erase hubs (flange diameters on opposite sides) do not.
 The CK Centerlock 157x12 moved to its Chris King page's figures on
 2026-12-21 (`validation/input-check-2026-12-21/`).
 
