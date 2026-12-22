@@ -73,6 +73,7 @@ test/build-link.test.js   Tests for that link format (npm test)
 test/share-text.test.js   Tests for the "Copy result" wording (npm test)
 test/my-wheel.test.js     Tests for the "My wheel" record (npm test)
 test/spokes.test.js       Sign conventions of the per-spoke output (npm test)
+test/license.test.js      engine.js carries Ford's full MIT notice (npm test)
 validation/reference.py   Computes ground-truth values via bike-wheel-calc
 validation/run.mjs        Runs engine.js on the same inputs, diffs, PASS/FAIL
 validation/hub_catalogue.json   The hub geometries used as the test matrix
@@ -84,10 +85,12 @@ validation/29in-hub-check-2026-10-24/   One-off: all 30 hubs at 29", both tools 
 validation/tool-check-2026-10-24/       One-off: both live tools vs Ford's library, 380 builds
 validation/input-check-2026-11-10/      One-off: where each input comes from, and how much each moves results
 validation/simulator-check-2026-11-11/  One-off: engine vs Ford's public wheel simulator (bicyclewheel.info)
+validation/tool-check-2026-12-14/, -12-21/  One-off: both live tools vs Ford's library, 1,280 builds each
+validation/input-check-2026-12-21/      One-off: inputs traced to sources (Chris King 157 correction)
 papers/                    Matthew Ford's own published papers, cited (see its README)
-literature/                Wheel papers by other authors, plus the Bike Tech archive
+literature/                Wheel papers by other authors, plus an index of Bike Tech
 literature/patents/        Patents on wheel truing and tensioning machines (not used by the engine)
-.github/workflows/validate.yml   Runs the validation on every push, automatically
+.github/workflows/validate.yml   Runs the validation on pushes and pull requests to main
 ```
 
 ## Validation
@@ -111,14 +114,14 @@ more than floating-point noise:
   builds it from the library's own `ModeMatrix` (fully-discrete spokes,
   lateral/radial coupled) and `Spoke.calc_tension_change`.
 
-**Current result: all 120 hub-setup rows pass.** Every metric agrees to
-within 3.2 × 10⁻¹³%, except discrete `T_c` at 1.2 × 10⁻⁹% (and `F_taco`,
-which uses it, at 5.8 × 10⁻¹⁰%): the library function
-solves that eigenproblem with scipy's general `eig()`, which scatters by
-that much from a symmetric solver (`eigh`) on the same matrices, and
-`engine.js` agrees with `eigh` to about 10⁻¹²%. `run.mjs` allows 10⁻⁷% for
-that one metric. See `validation/validation_baseline_2026-11-11.csv` for the
-full row-by-row comparison.
+**Current result (2026-12-21): all 120 hub-setup rows pass.** Every metric
+agrees to within 3.9 × 10⁻¹³%, except discrete `T_c` at 1.7 × 10⁻¹⁰% (and
+`F_taco`, which uses it, at 7.7 × 10⁻¹¹%): the library function solves that
+eigenproblem with scipy's general `eig()`, which scatters from a symmetric
+solver (`eigh`) on the same matrices, and `engine.js` agrees with `eigh` to
+about 10⁻¹²%. `run.mjs` allows 10⁻⁷% for that one metric. See
+`validation/validation_baseline_2026-12-21.csv` for the full row-by-row
+comparison, and `validation/README.md` for every dated check.
 
 **The rim the checks use** (`rim_constants` in `hub_catalogue.json`) is the
 one both tools use for every build: the DT Swiss TK540 as measured by
@@ -160,12 +163,12 @@ wheel-comparison-widget2's README lists every document with its link
 The CK Centerlock 157x12 moved to its Chris King page's figures on
 2026-12-21 (`validation/input-check-2026-12-21/`).
 
-This runs automatically on every push via GitHub Actions
-(`.github/workflows/validate.yml`) — not as a manual step someone has to
-remember. That automation is the actual fix for the drift problem this
-repo exists to solve: a hand-run check only catches drift if someone
-happens to run it; a check that runs on every commit catches it every
-time, whether anyone asks or not.
+This runs automatically on every push to `main` and every pull request via
+GitHub Actions (`.github/workflows/validate.yml`) — not as a manual step
+someone has to remember. That automation is the actual fix for the drift
+problem this repo exists to solve: a hand-run check only catches drift if
+someone happens to run it; a check that runs on every pull request and every push
+to `main` does not depend on that.
 
 **Per-spoke output** (`calc(..., { spokes: true })`, `spokeTensions`,
 `firstSlackCombined`, used by the Lab's spoke ring and load envelope) has
@@ -174,19 +177,14 @@ rim with `ModeMatrix.F_ext` at each of the four load points of one lacing
 period and reads every spoke's change with `Spoke.calc_tension_change`;
 it also applies a sideways and a straight-down load together, in one
 `F_ext` call, at 13 angles. `run_spokes.mjs` compares all of it with the
-engine. Current result, 120 builds: every spoke's tension change agrees to
-a relative 5 × 10⁻¹⁴, combined-load first slack to 3 × 10⁻¹³%, and the
-pure directions reproduce `F_rad` and `F_lat`. The same script also sweeps
-the load point across a whole lacing period in 32 steps: no build slackens
-a spoke sooner with the load between spokes than at a spoke, so loading at
-spoke points (as `F_lat`, `F_rad` and the envelope do) is the worst case.
-Latest run, 2026-11-11 (TK540 rim, sourced ERDs): all 120 builds pass, worst
-differences 3.4 × 10⁻¹⁴ (per-spoke tension change, relative) and
-3.6 × 10⁻¹³% (combined-load first slack); see
-`validation/spokes/spokes_baseline_2026-11-11.csv`. The figures above are
-from the first run, `spokes_baseline_2026-10-31.csv`, on the earlier
-placeholder rim. Adding the option left every existing output unchanged:
-`run.mjs` reproduced `validation_baseline_2026-10-25.csv` byte for byte.
+engine. Current result (2026-12-21), 120 builds: all pass; every spoke's
+tension change agrees to a relative 3.3 × 10⁻¹⁴, combined-load first slack
+to 3.6 × 10⁻¹³%, and the pure directions reproduce `F_rad` and `F_lat` (see
+`validation/spokes/spokes_baseline_2026-12-21.csv`). The same script also
+sweeps the load point across a whole lacing period in 32 steps: no build
+slackens a spoke sooner with the load between spokes than at a spoke, so
+loading at spoke points (as `F_lat`, `F_rad` and the envelope do) is the
+worst case.
 
 **Torque (pedal and brake)**, added 2026-11-07 for the Lab's TORSION tab:
 the per-spoke output also carries each spoke's tension change per newton
@@ -201,14 +199,10 @@ radial load (rider weight) at the same point. In the rigid-hub model it
 makes no difference whether the torque enters at the cassette or at the
 rotor. `reference_spokes.py` checks it against the library with the radial
 and tangential components applied together in one `F_ext` call, both
-torque directions, with and without a 60 kgf radial load. First result,
-120 builds: tangential tension changes agree to a relative 5 × 10⁻¹⁴ and
-first-slack torque to 8 × 10⁻¹³%; the library's own lowest spoke tension
-at that torque is zero to 4 × 10⁻¹⁵ of the DS tension. Those figures are
-from the first torque run, `validation/spokes/spokes_baseline_2026-11-07.csv`
-(placeholder rim); `run.mjs`'s main outputs were unchanged by it. Latest
-run, 2026-11-11 (TK540 rim, sourced ERDs): all 120 builds pass, first-slack
-torque within 6.6 × 10⁻¹³% (`spokes_baseline_2026-11-11.csv`).
+torque directions, with and without a 60 kgf radial load. Current result
+(2026-12-21), 120 builds: all pass; first-slack torque agrees to
+7.1 × 10⁻¹³%, and the library's own lowest spoke tension at that torque is
+zero to 4 × 10⁻¹⁵ of the DS tension.
 
 **Insight outputs**, added 2026-11-06 for the Lab's INSIGHTS and TORSION
 tabs, have their own check in `validation/insights/`: wind-up stiffness
@@ -217,8 +211,8 @@ tabs, have their own check in `validation/insights/`: wind-up stiffness
 length (`nSP_rad`, `nSP_lat`), lateral stiffness across spoke tension
 (tension softening), and the smeared buckling tension of each buckling shape
 n = 2..6 (`T_c_modes`). `reference_insights.py` computes them with the
-library and `run_insights.mjs` compares. Result on 2026-11-11: 1,740
-comparisons, worst difference 2.1 × 10⁻¹³%. `validation/insights/README.md`
+library and `run_insights.mjs` compares. Current result (2026-12-21): 1,740
+comparisons, worst difference 1.7 × 10⁻¹³%. `validation/insights/README.md`
 lists the source of each output and two gaps in the library that the
 reference script fills.
 
@@ -363,5 +357,7 @@ tools check it with `parse()` when they read it.
 `bike-wheel-calc`, MIT-licensed, included unmodified as a git submodule.
 `js/engine.js` is a derivative port of that same work and carries the
 same MIT terms.
-Everything else in this repo (validation scripts, this README) is
-© PostMillennium MTB, 2026.
+The validation scripts, tests and documentation written for this repo are
+© PostMillennium MTB, 2026. The PDFs under `papers/` and `literature/`
+belong to their authors and publishers, and each submodule keeps its own
+terms (see [`CREDITS.md`](./CREDITS.md)).
