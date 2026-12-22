@@ -88,7 +88,7 @@ validation/simulator-check-2026-11-11/  One-off: engine vs Ford's public wheel s
 validation/tool-check-2026-12-14/, -12-21/  One-off: both live tools vs Ford's library, 1,280 builds each
 validation/input-check-2026-12-21/      One-off: inputs traced to sources (Chris King 157 correction)
 papers/                    Matthew Ford's own published papers, cited (see its README)
-literature/                Wheel papers by other authors, plus an index of Bike Tech
+literature/                Wheel papers by other authors, plus the Bike Tech archive
 literature/patents/        Patents on wheel truing and tensioning machines (not used by the engine)
 .github/workflows/validate.yml   Runs the validation on pushes and pull requests to main
 ```

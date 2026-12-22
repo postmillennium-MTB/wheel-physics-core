@@ -26,7 +26,7 @@ js/my-wheel.js            Shared "My wheel" browser-only saved build (not physic
 validation/                Checks engine.js against bike-wheel-calc
 papers/                    Ford's own published papers (his work, cited)
 literature/                Wheel-mechanics papers by other authors
-literature/bike-tech-archive/  Index of Bike Tech (1982-1986); no scans stored
+literature/bike-tech-archive/  Full 24-issue run of Bike Tech (1982-1986)
 literature/patents/        Wheel truing/tensioning patents (reference only)
 third-party/dashdotrobot/  All of Ford's other repos, archived as git submodules
 CREDITS.md                 Full attribution + per-submodule license status
@@ -85,14 +85,15 @@ existing paper already answers or bears on the question:
   (spoke pattern, tension checking by ear, rim design terminology,
   historical measurement methods) → check
   `literature/bike-tech-archive/README.md`'s index too, not just
-  `papers/` and `literature/`'s individual citations. It indexes the full
-  run of *Bike Tech* (1982-1986), Rodale's technical newsletter (the scans
-  are at bulgier.net, not in this repo), and several issues are directly
-  on-topic for this engine — Price & Akers (1985) on lacing-pattern
-  stiffness (v4n3, already cited in `literature/README.md`), Chris Juden's
-  rim design/anatomy piece (v3n2), and John S. Allen's 1984 acoustic
-  spoke-tension test (v3n4) are the ones already flagged; the rest of the
-  run hasn't had a full read for relevance yet.
+  `papers/` and `literature/`'s individual citations. It's a full run of
+  *Bike Tech* (1982-1986), Rodale's technical newsletter, and several
+  issues are directly on-topic for this engine — Price & Akers (1985) on
+  lacing-pattern stiffness (`bike-tech-v4n3-jun1985.pdf`, already cited in
+  `literature/README.md`), Chris Juden's rim design/anatomy piece
+  (`bike-tech-v3n2-apr1984.pdf`), and John S. Allen's 1984 acoustic
+  spoke-tension test inside `bike-tech-v3n4-aug1984.pdf` are the ones
+  already flagged; the rest of the run hasn't had a full read for
+  relevance yet.
 
 **Never fabricate a citation or a number attributed to a paper.** If a
 claim can't be traced to a specific page/equation in one of the archived
@@ -105,8 +106,8 @@ estimated vs. derived, tiered honestly).
 
 This repository is public and GitHub Pages serves every file in it. Add a
 PDF only when its licence or its author allows redistribution, and say
-which in its README row; otherwise add the citation alone. The Brandt book
-and the *Bike Tech* scans are left out for this reason: don't add them.
+which in its README row; otherwise add the citation alone. Don't remove the
+Brandt book or the *Bike Tech* scans unless the owner asks.
 
 Two folders, kept deliberately separate so authorship stays unambiguous
 at a glance — don't merge them:
@@ -122,11 +123,13 @@ established format before adding a new entry. If a paper turns out
 relevant to something in `MTB-wheel-lab`'s regression or `js/engine.js`,
 cross-reference it there too rather than leaving it only listed here.
 
-`literature/bike-tech-archive/` is a periodical index, not discrete
-citations — see its own README, not the citation-table format above. A
-single issue from it that turns out directly relevant (like Price & Akers)
-still gets a normal citation row in `literature/README.md`, naming the
-issue and pointing at the index.
+`literature/bike-tech-archive/` is a periodical archive, not discrete
+citations, and follows its own convention
+(`bike-tech-v<vol>n<no>-<month/season><year>.pdf`) — see its own README,
+not the citation-table format above. A single issue from it that turns
+out directly relevant (like Price & Akers) still gets a normal citation
+row in `literature/README.md`, pointing at the file's path inside the
+archive rather than duplicating the PDF.
 
 ## Working with `third-party/dashdotrobot/`
 
