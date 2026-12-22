@@ -8,23 +8,26 @@ would blur that at a glance. See `papers/README.md` for his papers and
 
 | File | Citation |
 |---|---|
-| Not stored here (book, in print) | Brandt, J. (1981). *The Bicycle Wheel.* Avocet, Inc. Book, not a peer-reviewed paper — see "What is not stored here" below. |
+| [`brandt-1981-the-bicycle-wheel.pdf`](./brandt-1981-the-bicycle-wheel.pdf) | Brandt, J. (1981). *The Bicycle Wheel.* Avocet, Inc. Book, not a peer-reviewed paper — see the copyright note below. |
 | [`gavin-1996-spoke-patterns-and-spoke-fatigue.pdf`](./gavin-1996-spoke-patterns-and-spoke-fatigue.pdf) | Gavin, H.P. (1996). "Bicycle-Wheel Spoke Patterns and Spoke Fatigue." *ASCE Journal of Engineering Mechanics*, 122(8), pp. 736-742. |
 | [`minguez-vogwell-2008-analytical-model-radial-stiffness.pdf`](./minguez-vogwell-2008-analytical-model-radial-stiffness.pdf) | Mínguez, J.M., Vogwell, J. (2008). "An analytical model to study the radial stiffness and spoke load distribution in a modern racing bicycle wheel." *Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science*, 222(4), pp. 563-576. [DOI: 10.1243/09544062JMES802](https://doi.org/10.1243/09544062jmes802). Self-archived via University of Bath's Opus repository. |
-| Not stored here (*Bike Tech* 4(3); see [the index](./bike-tech-archive/README.md)) | Price, D., Akers, A. (1985). "Stiffness Characteristics of Bicycle Wheels." *Bike Tech*, 4(3), pp. 1-7, Rodale Press, Emmaus, PA. Widely cited (e.g. by Gavin 1996 above). |
-| Not stored here (*Bike Tech* 3(4); see [the index](./bike-tech-archive/README.md)) | Allen, J.S. (1984). "A Musical Test for Correct Spoke Tension." *Bike Tech*, 3(4), Aug. 1984, Rodale Press. |
+| [`bike-tech-archive/bike-tech-v4n3-jun1985.pdf`](./bike-tech-archive/bike-tech-v4n3-jun1985.pdf) | Price, D., Akers, A. (1985). "Stiffness Characteristics of Bicycle Wheels." *Bike Tech*, 4(3), pp. 1-7, Rodale Press, Emmaus, PA. Widely cited (e.g. by Gavin 1996 above); see `bike-tech-archive/README.md` for the full periodical run it came from. |
+| [`bike-tech-archive/bike-tech-v3n4-aug1984.pdf`](./bike-tech-archive/bike-tech-v3n4-aug1984.pdf) | Allen, J.S. (1984). "A Musical Test for Correct Spoke Tension." *Bike Tech*, 3(4), Aug. 1984, Rodale Press. Inside the archived issue. |
 | [`redfield-sutela-2012-mtb-wheel-endurance-testing.pdf`](./redfield-sutela-2012-mtb-wheel-endurance-testing.pdf) | Redfield, R.C., Sutela, C. (2012). "Mountain bike wheel endurance testing and modeling." *Procedia Engineering*, 34, pp. 658–663 (9th Conference of the International Sports Engineering Association). [DOI: 10.1016/j.proeng.2012.04.112](https://doi.org/10.1016/j.proeng.2012.04.112). U.S. government work; open access, CC BY-NC-ND. |
 | [`meijaard-2007-bicycle-balance-and-steer-benchmark.pdf`](./meijaard-2007-bicycle-balance-and-steer-benchmark.pdf) | Meijaard, J.P., Papadopoulos, J.M., Ruina, A., Schwab, A.L. (2007). "Linearized dynamics equations for the balance and steer of a bicycle: a benchmark and review." Author-generated preprint, final revision 9 June 2007. Bike handling, not wheel strength; see below. |
 
-## What is not stored here
+## Copyright note on the Brandt book
 
-This repository is public and served by GitHub Pages, so a PDF committed
-here is published to anyone. Two sources are therefore cited without a
-copy: Brandt's *The Bicycle Wheel*, a commercially published book that is
-still in print, and the *Bike Tech* scans, for which no permission to
-redistribute is recorded. Use your own copy of the book; the newsletter's
-[index](./bike-tech-archive/README.md) says where its scans are. Don't add
-either back.
+Unlike the self-archived academic PDFs above (author manuscripts the
+authors themselves distribute freely), *The Bicycle Wheel* is a
+commercially published, still-in-print book with no author-granted
+self-archiving permission. It's kept here because it's the foundational
+practical/engineering text modern wheel theory builds on — Ford's own
+thesis and papers cite it, and it's the common reference wheelbuilders and
+researchers both work from — but its copyright status is materially
+different from everything else in this repo. Treat it as internal
+reference only, not something to link publicly or redistribute outside
+this org.
 
 ## What's in the Brandt book, briefly
 
@@ -155,8 +158,9 @@ against the originals.
 ## Adding more
 
 Same convention as `papers/`: `<first-author>-<year>-<slug>.pdf`, plus a
-citation row and a short summary above. Commit the PDF only when its licence
-or its author allows redistribution; otherwise add the citation alone. If a paper here ends up directly
+citation row and a short summary above. For a new addition, commit the PDF
+only when its licence or its author allows redistribution; otherwise add the
+citation alone. If a paper here ends up directly
 relevant to a specific assumption or beta in `MTB-wheel-lab`'s regression
 or `js/engine.js`'s model, cite it there too rather than leaving it only
 listed here unreferenced.
