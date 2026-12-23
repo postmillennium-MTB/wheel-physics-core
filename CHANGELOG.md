@@ -4,6 +4,18 @@ The engine implements Matthew Ford's Mode Matrix method (Ford 2018, PhD
 thesis, Northwestern). Newest first. Dated check results live under
 `validation/`.
 
+## 2026-12-23
+
+- All 30 hubs read again at their sources, with a second source for 23 of them
+  (`validation/hub-double-check-2026-12-22/`). Two entries in
+  `validation/hub_catalogue.json` change:
+  - CK Centerlock 157x12: 28.6 / 42.6 → 28.8 / 40.3 mm DS / NDS. Chris King's
+    Gen 4 manual gives these figures; its product page gives the ones used
+    since 2026-12-21.
+  - DT Swiss 350 6-Bolt 148x12: 23.3 / 36.6 mm, flanges 52 / 58 → 23.4 / 36.6,
+    50.5 / 60 DS / NDS, the 2021 version, to match the 157 beside it.
+- New 2026-12-23 baselines; only those two hubs' rows change. No engine change.
+
 ## 2026-12-22
 
 - `js/engine.js` now opens with the full MIT notice from `bike-wheel-calc`

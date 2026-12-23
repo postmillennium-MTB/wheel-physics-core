@@ -114,10 +114,10 @@
   {
    "name": "h28 DT Swiss 350 6-Bolt 148x12",
    "std": 148,
-   "ds": 23.3,
+   "ds": 23.4,
    "nds": 36.6,
-   "pds": 52,
-   "pnds": 58
+   "pds": 50.5,
+   "pnds": 60
   },
   {
    "name": "h30 e*thirteen Sidekick 148x12",
@@ -154,8 +154,8 @@
   {
    "name": "h7 CK Centerlock 157x12",
    "std": 157,
-   "ds": 28.6,
-   "nds": 42.6,
+   "ds": 28.8,
+   "nds": 40.3,
    "pds": 57.4,
    "pnds": 57.4
   },
