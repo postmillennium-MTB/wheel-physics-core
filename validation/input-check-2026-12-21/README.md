@@ -9,6 +9,11 @@ right. This check traces every input constant the tools feed the engine to
 a source, repeating `../input-check-2026-11-10/` and, this time, reading
 the hub dimensions against manufacturer pages where they could be reached.
 
+> **Update, 2026-12-23:** the tools moved to the product page's figures after
+> this check, and have since moved back to 28.8 / 40.3. Chris King's own Gen 4
+> manual gives those, and so do four shops and a hub chart. See
+> `../hub-double-check-2026-12-22/`.
+
 ## In plain words
 
 **What was checked.** Where every number fed into the calculation comes

@@ -1,0 +1,235 @@
+{
+ "hubs": 30,
+ "lab_equals_widget": 30,
+ "first_source": {
+  "match": [
+   "h1 Onyx MFU 148x12",
+   "h2 Onyx 157x12",
+   "h3 Onyx Vesper 157x12",
+   "h4 Spank Hex J-Type 157x12",
+   "h5 Spank Hex J-Type 148x12",
+   "h6 CK Centerlock 148x12",
+   "h7 CK Centerlock 157x12",
+   "h8 Project 321 G3 148x12",
+   "h9 Project 321 G3 157x12",
+   "h10 I9 Hydra Mountain 6-Bolt 148x12",
+   "h11 I9 Hydra 6-Bolt 157x12",
+   "h12 I9 Hydra Centerlock 148x12",
+   "h13 I9 Hydra Centerlock 157x12",
+   "h14 I9 1/1 Mountain 6-Bolt 148x12",
+   "h15 Hope Pro5 6-Bolt 148x12",
+   "h16 Hope Pro5 6-Bolt 157x12",
+   "h17 Erase MTB IS V2 148x12",
+   "h18 Erase MTB IS V2 157x12",
+   "h19 Hadley 157x12",
+   "h20 Hadley 148x12",
+   "h21 OneUp 148x12",
+   "h22 OneUp 157x12",
+   "h23 KOM Xeno 148x12",
+   "h24 KOM Xeno 157x12",
+   "h26 DMR Zone Centerlock 157x12",
+   "h30 e*thirteen Sidekick 148x12",
+   "h31 e*thirteen Sidekick Pro 157x12"
+  ],
+  "differ": [],
+  "not_opened": [
+   "h27 DMR Zone Centerlock 148x12",
+   "h28 DT Swiss 350 6-Bolt 148x12",
+   "h29 DT Swiss 350 6-Bolt 157x12"
+  ]
+ },
+ "second_source": {
+  "all_four_match": [
+   "h6 CK Centerlock 148x12",
+   "h10 I9 Hydra Mountain 6-Bolt 148x12",
+   "h11 I9 Hydra 6-Bolt 157x12",
+   "h12 I9 Hydra Centerlock 148x12",
+   "h13 I9 Hydra Centerlock 157x12",
+   "h14 I9 1/1 Mountain 6-Bolt 148x12",
+   "h15 Hope Pro5 6-Bolt 148x12",
+   "h16 Hope Pro5 6-Bolt 157x12",
+   "h19 Hadley 157x12",
+   "h21 OneUp 148x12",
+   "h22 OneUp 157x12",
+   "h26 DMR Zone Centerlock 157x12",
+   "h27 DMR Zone Centerlock 148x12",
+   "h28 DT Swiss 350 6-Bolt 148x12",
+   "h29 DT Swiss 350 6-Bolt 157x12",
+   "h30 e*thirteen Sidekick 148x12",
+   "h31 e*thirteen Sidekick Pro 157x12"
+  ],
+  "diameters_match": [
+   "h1 Onyx MFU 148x12",
+   "h2 Onyx 157x12",
+   "h3 Onyx Vesper 157x12",
+   "h17 Erase MTB IS V2 148x12",
+   "h18 Erase MTB IS V2 157x12"
+  ],
+  "disagree": [
+   "h7 CK Centerlock 157x12"
+  ],
+  "none": [
+   "h4 Spank Hex J-Type 157x12",
+   "h5 Spank Hex J-Type 148x12",
+   "h8 Project 321 G3 148x12",
+   "h9 Project 321 G3 157x12",
+   "h20 Hadley 148x12",
+   "h23 KOM Xeno 148x12",
+   "h24 KOM Xeno 157x12"
+  ]
+ },
+ "chris_king_157": {
+  "ck148": {
+   "strength": {
+    "F_lat": 43.92,
+    "F_rad": 213.7
+   },
+   "stiffness": {
+    "K_lat": 130.18,
+    "K_rad": 5257,
+    "K_tor": 1045
+   },
+   "balance_pct": 66.4
+  },
+  "product_page_as_in_tools": {
+   "strength": {
+    "F_lat": 50.5,
+    "F_rad": 217.6
+   },
+   "stiffness": {
+    "K_lat": 172.18,
+    "K_rad": 5233,
+    "K_tor": 1040
+   },
+   "balance_pct": 67.5
+  },
+  "manual": {
+   "strength": {
+    "F_lat": 52.52,
+    "F_rad": 228.1
+   },
+   "stiffness": {
+    "K_lat": 161.8,
+    "K_rad": 5239,
+    "K_tor": 1046
+   },
+   "balance_pct": 71.8
+  },
+  "lead_157_over_148": {
+   "product_page": {
+    "F_lat_pct": 15,
+    "K_lat_pct": 32.3
+   },
+   "manual": {
+    "F_lat_pct": 19.6,
+    "K_lat_pct": 24.3
+   }
+  }
+ },
+ "dt_swiss_350_148": {
+  "before_2021_as_in_tools": {
+   "strength": {
+    "F_lat": 41.98,
+    "F_rad": 207.5
+   },
+   "stiffness": {
+    "K_lat": 129.57,
+    "K_rad": 5255,
+    "K_tor": 972
+   },
+   "balance_pct": 63.8
+  },
+  "from_2021": {
+   "strength": {
+    "F_lat": 42.14,
+    "F_rad": 208.2
+   },
+   "stiffness": {
+    "K_lat": 129.99,
+    "K_rad": 5255,
+    "K_tor": 983
+   },
+   "balance_pct": 63.9
+  },
+  "dt157": {
+   "strength": {
+    "F_lat": 49.62,
+    "F_rad": 219.3
+   },
+   "stiffness": {
+    "K_lat": 162.87,
+    "K_rad": 5236,
+    "K_tor": 983
+   },
+   "balance_pct": 67.9
+  },
+  "lead_157_over_148": {
+   "mixed_generations": {
+    "F_lat_pct": 18.2,
+    "K_lat_pct": 25.7
+   },
+   "both_from_2021": {
+    "F_lat_pct": 17.8,
+    "K_lat_pct": 25.3
+   }
+  }
+ },
+ "flange_moves_outward_148_to_157_mm": {
+  "Onyx 157x12": {
+   "nds": 4.5,
+   "ds": 4.5
+  },
+  "Spank Hex J-Type 157x12": {
+   "nds": 2.5,
+   "ds": 4.5
+  },
+  "CK Centerlock 157x12": {
+   "nds": 6.3,
+   "ds": 4.6
+  },
+  "Project 321 G3 157x12": {
+   "nds": 0,
+   "ds": 4.5
+  },
+  "I9 Hydra 6-Bolt 157x12": {
+   "nds": 3,
+   "ds": 4
+  },
+  "I9 Hydra Centerlock 157x12": {
+   "nds": 4,
+   "ds": 5
+  },
+  "Hope Pro5 6-Bolt 157x12": {
+   "nds": 4.6,
+   "ds": 4.4
+  },
+  "Erase MTB IS V2 157x12": {
+   "nds": 4.5,
+   "ds": 4.5
+  },
+  "Hadley 157x12": {
+   "nds": 4.4,
+   "ds": 4.6
+  },
+  "OneUp 157x12": {
+   "nds": -3,
+   "ds": 3
+  },
+  "KOM Xeno 157x12": {
+   "nds": 4.5,
+   "ds": 4.5
+  },
+  "DMR Zone Centerlock 157x12": {
+   "nds": 3,
+   "ds": 4
+  },
+  "DT Swiss 350 6-Bolt 157x12": {
+   "nds": 4.5,
+   "ds": 4.6
+  },
+  "e*thirteen Sidekick Pro 157x12": {
+   "nds": 4.5,
+   "ds": 4.5
+  }
+ }
+}

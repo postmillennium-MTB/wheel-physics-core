@@ -7,6 +7,11 @@ method is only as good as the hub measurements fed into it. This check goes
 looking for the documents behind the 16 hubs that had none on record in
 `../input-check-2026-12-22/`.
 
+> **Update, 2026-12-23:** Hadley has no website of its own; Balle Racing is
+> where its hubs are sold, so its listings are the first source. All 30 hubs
+> were read again in `../hub-double-check-2026-12-22/`, which also backs the
+> three corrections below with a second source.
+
 ## In plain words
 
 **What was checked.** 16 of the 30 hubs in the tools had no source recorded.

@@ -1,0 +1,67 @@
+id,kind,nds,ds,pnds,pds,source,link,note
+h1,first,36.9,22.92,50,50,Onyx (maker) product page,https://onyxrp.com/store/mtb-hubs/onyx-mtb-mfu-boost-cl-ms-148-12-thru-bolt-rear-hub/,Center Lock version
+h2,first,41.4,27.42,50,50,Onyx (maker) product page,https://onyxrp.com/store/mtb-hubs/downhill-superboost-bike-hubs/onyx-mtb-mfu-cl-ms-157-12-thru-bolt-rear-hub/,Center Lock version
+h3,first,41.4,26.97,42,50,Onyx (maker) product page,https://onyxrp.com/store/mtb-hubs/downhill-superboost-bike-hubs/onyx-vesper-mtb-dh-cl-ms-157-12-thru-bolt-rear-hub/,Center Lock version
+h4,first,39.5,29.5,58,64,Spank (maker) hub dimensions PDF,https://cdn.shopify.com/s/files/1/2363/5997/files/SPANK_IND_-_HEX_DRIVE_HUBS_Dimensions.pdf?v=1616377620,HEX J-Type R150/157
+h5,first,37,25,58,64,Spank (maker) hub dimensions PDF,https://cdn.shopify.com/s/files/1/2363/5997/files/SPANK_IND_-_HEX_DRIVE_HUBS_Dimensions.pdf?v=1616377620,HEX J-Type Boost R148
+h6,first,36.3,24,57.4,57.4,Chris King (maker) product page,https://chrisking.com/products/boost-centerlock-rear,
+h7,first,42.6,28.6,57.4,57.4,Chris King (maker) product page,https://chrisking.com/products/superboost-centerlock-rear,Contradicted by the maker's own manual: see the h7 'second' rows
+h8,first,32,22,55,60.5,Project 321 (maker) dimension chart PDF,https://cdn.shopify.com/s/files/1/0692/1273/3715/files/G3-RG3-Hub-Dimensions.pdf?v=1773754986,G3 148mm Boost
+h9,first,32,26.5,55,60.5,Project 321 (maker) dimension chart PDF,https://cdn.shopify.com/s/files/1/0692/1273/3715/files/G3-RG3-Hub-Dimensions.pdf?v=1773754986,G3 157mm Super Boost
+h10,first,38,25,58,60,Industry Nine (maker) PDF,https://cdn.shopify.com/s/files/1/0662/2124/4610/files/6bmtnrr-112022.pdf,Hubshell 148
+h11,first,41,29,58,60,Industry Nine (maker) PDF,https://cdn.shopify.com/s/files/1/0662/2124/4610/files/6bmtnrr-112022.pdf,Hubshell 150/157
+h12,first,39,24,49,60,Industry Nine (maker) PDF,https://cdn.shopify.com/s/files/1/0662/2124/4610/files/clmtnrr.pdf,Hubshell 148
+h13,first,43,29,49,60,Industry Nine (maker) PDF,https://cdn.shopify.com/s/files/1/0662/2124/4610/files/clmtnrr.pdf,Hubshell 157
+h14,first,37,23,58,60,Industry Nine (maker) PDF,https://cdn.shopify.com/s/files/1/0662/2124/4610/files/1-1mtn6brr.pdf,1/1 hubshell 148
+h15,first,35,22.6,57,59,Hope (maker) Pro5 PCD J-Bend PDF,https://www.hopetech.com/webtop/modules/_repository/1/documents/Pro5_PCD_J_Bend_2025.pdf,PRO5 Rear 148 6 Bolt
+h16,first,39.6,27,57,59,Hope (maker) Pro5 PCD J-Bend PDF,https://www.hopetech.com/webtop/modules/_repository/1/documents/Pro5_PCD_J_Bend_2025.pdf,PRO5 Rear 157 SB 6 Bolt
+h17,first,38,25,56,50,Erase (maker) geometry chart PDF,https://www.erasecomponents.com/geometrychart,V2 J-Bend MTB IS 148x12
+h18,first,42.5,29.5,56,50,Erase (maker) geometry chart PDF,https://www.erasecomponents.com/geometrychart,V2 J-Bend MTB IS 157x12
+h19,first,41.5,27.5,59,59,Balle Racing (Hadley's retail site),https://www.balleracing.com/hadley-157mm-x-12mm-thru-axle-rear-hubs/hadley-rear-silver-157mm-x-12mm-thru-axle-hub,6-bolt version
+h20,first,37.1,22.9,52,59,Balle Racing (Hadley's retail site),https://www.balleracing.com/hadley-148mm-x-12mm-boost-rear-hubs/silver-boost-center-lock-148mm-x-12mm-shimano-hg,Center Lock version; five Center Lock listings there agree
+h21,first,38,23,52,48,OneUp (maker) product page,https://www.oneupcomponents.com/products/rear-hub,
+h22,first,35,26,52.5,48,OneUp (maker) product page,https://www.oneupcomponents.com/products/rear-hub-157x12,
+h23,first,30.5,23.5,46,46,KOM (maker) 2023v8.0 PDF,https://a57737a1-faee-44f3-9d3e-369eef96078a.filesusr.com/ugd/f3b2d6_b44b975756194f24bea35c5b5da6b68a.pdf?index=true,
+h24,first,35,28,46,46,KOM (maker) 2023v8.0 PDF,https://a57737a1-faee-44f3-9d3e-369eef96078a.filesusr.com/ugd/f3b2d6_b44b975756194f24bea35c5b5da6b68a.pdf?index=true,Super Boost 157
+h26,first,41,25,56,56,DMR (maker) product page,https://dmrbikes.com/products/dmr-zone-super-boost-rear-hub,
+h30,first,38,21,60,60,e*thirteen (maker) support article,https://support.ethirteen.com/hc/en-us/articles/29875435477787-Sidekick-Hub-Dimensions-for-Wheelbuilding,Sidekick V2 148X12
+h31,first,42.5,25.5,60,60,e*thirteen (maker) support article,https://support.ethirteen.com/hc/en-us/articles/29875435477787-Sidekick-Hub-Dimensions-for-Wheelbuilding,Sidekick Pro V2 157X12
+h1,second,,,50,50,LoamLabs wheel component library,https://loamlabsusa.com/pages/wheel-component-library,Diameters only; listed as Onyx Classic Rear Centerlock with no spacing
+h2,second,,,50,50,LoamLabs wheel component library,https://loamlabsusa.com/pages/wheel-component-library,Diameters only; listed as Onyx Classic Rear Centerlock with no spacing
+h3,second,,,42,50,LoamLabs wheel component library,https://loamlabsusa.com/pages/wheel-component-library,Diameters only; Vesper Rear Centerlock with no spacing
+h6,second,36.3,24,57.4,57.4,Chris King Boost Gen 4 manual r2 p. 22,https://cdn.shopify.com/s/files/1/2920/2114/files/Chrisking_Boost_manual_r2.pdf?v=1738712697,The maker's own second document
+h6,second,36.3,24,57.4,57.4,Travers Bikes spoke calculator,https://www.traversbikes.com/spoke-calculator/hub/ck-boost-cl-r148,
+h7,second,40.3,28.8,57.4,57.4,Chris King Boost Gen 4 manual r2 p. 21,https://cdn.shopify.com/s/files/1/2920/2114/files/Chrisking_Boost_manual_r2.pdf?v=1738712697,The maker's own second document; heading 'Boost Rear Superboost'
+h7,second,40.3,28.8,57.4,57.4,AVT shop listing (Gen 4 Centerlock),https://avt.bike/products/chris-king-centerlock-superboost-gen-4-rear-hub,
+h7,second,40.3,28.8,57.4,57.4,Steed Cycles shop listing,https://steedcycles.com/products/chris-king-super-boost-centerlock-stainless-steel-bearing-rear-hub-157x12,
+h7,second,40.3,28.8,57.4,57.4,LoamLabs shop listing,https://loamlabsusa.com/products/chris-king-superboost-rear-hub-centerlock-12x157mm,
+h7,second,40.3,28.8,57.4,57.4,RBikes shop listing,https://www.rbikes.com/product/chris-king-superboost-centerlock-rear-steel-576929-1.htm,
+h7,second,40.3,28.8,57.4,57.4,Velodrop hub chart,https://velodrop.com/resources/hubs/chris-king-hub-dimensions-and-flange-measurements/,Chart last updated November 2024
+h7,second,42.6,28.6,57.4,57.4,LordGun shop listing (6-bolt version),https://www.lordgun.com.au/chris-king-rear-superboost-6-holes-rear-hub-2,The 6-bolt hub; matches Chris King's 6-bolt product page
+h10,second,38,25,58,60,Velodrop hub chart,https://velodrop.com/resources/hubs/industry-nine-hub-dimensions-chart-measurements-for-i9-wheels/,
+h11,second,41,29,58,60,Velodrop hub chart,https://velodrop.com/resources/hubs/industry-nine-hub-dimensions-chart-measurements-for-i9-wheels/,
+h12,second,39,24,49,60,Velodrop hub chart,https://velodrop.com/resources/hubs/industry-nine-hub-dimensions-chart-measurements-for-i9-wheels/,
+h13,second,43,29,49,60,Velodrop hub chart,https://velodrop.com/resources/hubs/industry-nine-hub-dimensions-chart-measurements-for-i9-wheels/,Backs the 28 to 29 mm correction
+h14,second,37,23,58,60,Velodrop hub chart,https://velodrop.com/resources/hubs/industry-nine-hub-dimensions-chart-measurements-for-i9-wheels/,
+h15,second,35,22.6,57,59,Velodrop hub chart,https://velodrop.com/resources/hubs/hope-hub-dimensions-and-flange-measurements-chart/,
+h15,second,35,22.6,57,59,Travers Bikes spoke calculator,https://www.traversbikes.com/spoke-calculator/hub/hope-pro5-r148-6b,
+h16,second,39.6,27,57,59,Velodrop hub chart,https://velodrop.com/resources/hubs/hope-hub-dimensions-and-flange-measurements-chart/,
+h16,second,39.6,27,57,59,Travers Bikes spoke calculator,https://www.traversbikes.com/spoke-calculator/hub/hope-pro5-r157,
+h17,second,,,56,50,LoamLabs wheel component library,https://loamlabsusa.com/pages/wheel-component-library,Diameters only; backs the side swap correction
+h18,second,,,56,50,LoamLabs wheel component library,https://loamlabsusa.com/pages/wheel-component-library,Diameters only; backs the side swap correction
+h19,second,41.5,27.5,59,59,Vital MTB product guide,https://www.vitalmtb.com/product/guide/rear-hubs/hadley/super-boost-157mm-x-12mm-thru-axle-48206,32-hole version
+h21,second,38,23,52,48,Velodrop hub chart,https://velodrop.com/resources/hubs/oneup-hub-dimensions-and-flange-measurements/,
+h22,second,35,26,52.5,48,Steed Cycles shop listing,https://steedcycles.com/products/oneup-157mm-rear-hub,
+h26,second,41,25,56,56,Winstanleys Bikes shop listing,https://winstanleysbikes.co.uk/dmr-zone-rear-hub,
+h26,second,41,25,56,56,Tredz shop listing,https://www.tredz.co.uk/.DMR-Zone-MTB-Boost-Hubs_122777.htm,
+h27,second,38,21,56,56,Winstanleys Bikes shop listing,https://winstanleysbikes.co.uk/dmr-zone-rear-hub,
+h27,second,38,21,56,56,Tredz shop listing,https://www.tredz.co.uk/.DMR-Zone-MTB-Boost-Hubs_122777.htm,
+h27,second,38,21,56,56,Cycle Solutions shop listing,https://www.cyclesolutions.co.uk/components/wheels/dmr-zone-wheel-hub--rear-boost__40227,
+h28,second,36.6,23.3,58,52,Velodrop hub chart (row without a year),https://velodrop.com/resources/hubs/dt-swiss-mtb-classic-hub-dimensions/,The version before 2021
+h28,newer,36.6,23.4,60,50.5,Velodrop hub chart (2021+ row),https://velodrop.com/resources/hubs/dt-swiss-mtb-classic-hub-dimensions/,
+h28,newer,36.6,23.4,60,50.5,Fair Wheel Bikes shop listing,https://www.fairwheelbikes.com/dt-swiss-350-j-bend-boost-disc-rear-hub.html,Current 350 Boost 6-bolt
+h28,newer,,,60,50.5,bike-components shop listing,https://www.bike-components.de/en/DT-Swiss/350-Classic-MTB-Boost-6-Bolt-Disc-Rear-Hub-2021-Model-p84201/,Diameters only; 2021 model
+h29,second,41.1,27.9,60,50.5,Velodrop hub chart (2021+ row),https://velodrop.com/resources/hubs/dt-swiss-mtb-classic-hub-dimensions/,The 2021+ version
+h29,second,41.1,27.9,60,50.5,Freespoke hub database,https://kstoerz.com/freespoke/hub/1026,The 2021+ version; credits DT's spoke calculator
+h30,second,38,21,60,60,Travers Bikes spoke calculator,https://www.traversbikes.com/spoke-calculator/hub/e13-sidekick-r148,
+h31,second,42.5,25.5,60,60,Travers Bikes spoke calculator,https://www.traversbikes.com/spoke-calculator/hub/e13-sidekick-r157,Sidekick V2 157; e*thirteen lists the Pro with the same figures
