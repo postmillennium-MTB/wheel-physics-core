@@ -1,0 +1,158 @@
+{
+ "read": "2026-12-22 from the live pages, after the day's corrections went live",
+ "units": "mm; nds/ds = centre to flange, pnds/pds = spoke-hole circle; nds = non-drive side",
+ "lab": "https://www.postmillenniumrenaissance.com/wheel-lab/#hubspecs",
+ "widget": "https://postmillennium-mtb.github.io/wheel-comparison-widget2/",
+ "hubs": {
+  "h1": {
+   "name": "Onyx MFU 148x12",
+   "lab": {"nds": 36.9, "ds": 22.92, "pnds": 50.0, "pds": 50.0},
+   "widget": {"nds": 36.9, "ds": 22.92, "pnds": 50.0, "pds": 50.0}
+  },
+  "h2": {
+   "name": "Onyx 157x12",
+   "lab": {"nds": 41.4, "ds": 27.42, "pnds": 50.0, "pds": 50.0},
+   "widget": {"nds": 41.4, "ds": 27.42, "pnds": 50.0, "pds": 50.0}
+  },
+  "h3": {
+   "name": "Onyx Vesper 157x12",
+   "lab": {"nds": 41.4, "ds": 26.97, "pnds": 42.0, "pds": 50.0},
+   "widget": {"nds": 41.4, "ds": 26.97, "pnds": 42.0, "pds": 50.0}
+  },
+  "h4": {
+   "name": "Spank Hex J-Type 157x12",
+   "lab": {"nds": 39.5, "ds": 29.5, "pnds": 58.0, "pds": 64.0},
+   "widget": {"nds": 39.5, "ds": 29.5, "pnds": 58.0, "pds": 64.0}
+  },
+  "h5": {
+   "name": "Spank Hex J-Type 148x12",
+   "lab": {"nds": 37.0, "ds": 25.0, "pnds": 58.0, "pds": 64.0},
+   "widget": {"nds": 37.0, "ds": 25.0, "pnds": 58.0, "pds": 64.0}
+  },
+  "h6": {
+   "name": "CK Centerlock 148x12",
+   "lab": {"nds": 36.3, "ds": 24.0, "pnds": 57.4, "pds": 57.4},
+   "widget": {"nds": 36.3, "ds": 24.0, "pnds": 57.4, "pds": 57.4}
+  },
+  "h7": {
+   "name": "CK Centerlock 157x12",
+   "lab": {"nds": 42.6, "ds": 28.6, "pnds": 57.4, "pds": 57.4},
+   "widget": {"nds": 42.6, "ds": 28.6, "pnds": 57.4, "pds": 57.4}
+  },
+  "h8": {
+   "name": "Project 321 G3 148x12",
+   "lab": {"nds": 32.0, "ds": 22.0, "pnds": 55.0, "pds": 60.5},
+   "widget": {"nds": 32.0, "ds": 22.0, "pnds": 55.0, "pds": 60.5}
+  },
+  "h9": {
+   "name": "Project 321 G3 157x12",
+   "lab": {"nds": 32.0, "ds": 26.5, "pnds": 55.0, "pds": 60.5},
+   "widget": {"nds": 32.0, "ds": 26.5, "pnds": 55.0, "pds": 60.5}
+  },
+  "h10": {
+   "name": "I9 Hydra Mountain 6-Bolt 148x12",
+   "lab": {"nds": 38.0, "ds": 25.0, "pnds": 58.0, "pds": 60.0},
+   "widget": {"nds": 38.0, "ds": 25.0, "pnds": 58.0, "pds": 60.0}
+  },
+  "h11": {
+   "name": "I9 Hydra 6-Bolt 157x12",
+   "lab": {"nds": 41.0, "ds": 29.0, "pnds": 58.0, "pds": 60.0},
+   "widget": {"nds": 41.0, "ds": 29.0, "pnds": 58.0, "pds": 60.0}
+  },
+  "h12": {
+   "name": "I9 Hydra Centerlock 148x12",
+   "lab": {"nds": 39.0, "ds": 24.0, "pnds": 49.0, "pds": 60.0},
+   "widget": {"nds": 39.0, "ds": 24.0, "pnds": 49.0, "pds": 60.0}
+  },
+  "h13": {
+   "name": "I9 Hydra Centerlock 157x12",
+   "lab": {"nds": 43.0, "ds": 29.0, "pnds": 49.0, "pds": 60.0},
+   "widget": {"nds": 43.0, "ds": 29.0, "pnds": 49.0, "pds": 60.0}
+  },
+  "h14": {
+   "name": "I9 1/1 Mountain 6-Bolt 148x12",
+   "lab": {"nds": 37.0, "ds": 23.0, "pnds": 58.0, "pds": 60.0},
+   "widget": {"nds": 37.0, "ds": 23.0, "pnds": 58.0, "pds": 60.0}
+  },
+  "h15": {
+   "name": "Hope Pro5 6-Bolt 148x12",
+   "lab": {"nds": 35.0, "ds": 22.6, "pnds": 57.0, "pds": 59.0},
+   "widget": {"nds": 35.0, "ds": 22.6, "pnds": 57.0, "pds": 59.0}
+  },
+  "h16": {
+   "name": "Hope Pro5 6-Bolt 157x12",
+   "lab": {"nds": 39.6, "ds": 27.0, "pnds": 57.0, "pds": 59.0},
+   "widget": {"nds": 39.6, "ds": 27.0, "pnds": 57.0, "pds": 59.0}
+  },
+  "h17": {
+   "name": "Erase MTB IS V2 148x12",
+   "lab": {"nds": 38.0, "ds": 25.0, "pnds": 56.0, "pds": 50.0},
+   "widget": {"nds": 38.0, "ds": 25.0, "pnds": 56.0, "pds": 50.0}
+  },
+  "h18": {
+   "name": "Erase MTB IS V2 157x12",
+   "lab": {"nds": 42.5, "ds": 29.5, "pnds": 56.0, "pds": 50.0},
+   "widget": {"nds": 42.5, "ds": 29.5, "pnds": 56.0, "pds": 50.0}
+  },
+  "h19": {
+   "name": "Hadley 157x12",
+   "lab": {"nds": 41.5, "ds": 27.5, "pnds": 59.0, "pds": 59.0},
+   "widget": {"nds": 41.5, "ds": 27.5, "pnds": 59.0, "pds": 59.0}
+  },
+  "h20": {
+   "name": "Hadley 148x12",
+   "lab": {"nds": 37.1, "ds": 22.9, "pnds": 52.0, "pds": 59.0},
+   "widget": {"nds": 37.1, "ds": 22.9, "pnds": 52.0, "pds": 59.0}
+  },
+  "h21": {
+   "name": "OneUp 148x12",
+   "lab": {"nds": 38.0, "ds": 23.0, "pnds": 52.0, "pds": 48.0},
+   "widget": {"nds": 38.0, "ds": 23.0, "pnds": 52.0, "pds": 48.0}
+  },
+  "h22": {
+   "name": "OneUp 157x12",
+   "lab": {"nds": 35.0, "ds": 26.0, "pnds": 52.5, "pds": 48.0},
+   "widget": {"nds": 35.0, "ds": 26.0, "pnds": 52.5, "pds": 48.0}
+  },
+  "h23": {
+   "name": "KOM Xeno 148x12",
+   "lab": {"nds": 30.5, "ds": 23.5, "pnds": 46.0, "pds": 46.0},
+   "widget": {"nds": 30.5, "ds": 23.5, "pnds": 46.0, "pds": 46.0}
+  },
+  "h24": {
+   "name": "KOM Xeno 157x12",
+   "lab": {"nds": 35.0, "ds": 28.0, "pnds": 46.0, "pds": 46.0},
+   "widget": {"nds": 35.0, "ds": 28.0, "pnds": 46.0, "pds": 46.0}
+  },
+  "h26": {
+   "name": "DMR Zone Centerlock 157x12",
+   "lab": {"nds": 41.0, "ds": 25.0, "pnds": 56.0, "pds": 56.0},
+   "widget": {"nds": 41.0, "ds": 25.0, "pnds": 56.0, "pds": 56.0}
+  },
+  "h27": {
+   "name": "DMR Zone Centerlock 148x12",
+   "lab": {"nds": 38.0, "ds": 21.0, "pnds": 56.0, "pds": 56.0},
+   "widget": {"nds": 38.0, "ds": 21.0, "pnds": 56.0, "pds": 56.0}
+  },
+  "h28": {
+   "name": "DT Swiss 350 6-Bolt 148x12",
+   "lab": {"nds": 36.6, "ds": 23.3, "pnds": 58.0, "pds": 52.0},
+   "widget": {"nds": 36.6, "ds": 23.3, "pnds": 58.0, "pds": 52.0}
+  },
+  "h29": {
+   "name": "DT Swiss 350 6-Bolt 157x12",
+   "lab": {"nds": 41.1, "ds": 27.9, "pnds": 60.0, "pds": 50.5},
+   "widget": {"nds": 41.1, "ds": 27.9, "pnds": 60.0, "pds": 50.5}
+  },
+  "h30": {
+   "name": "e*thirteen Sidekick 148x12",
+   "lab": {"nds": 38.0, "ds": 21.0, "pnds": 60.0, "pds": 60.0},
+   "widget": {"nds": 38.0, "ds": 21.0, "pnds": 60.0, "pds": 60.0}
+  },
+  "h31": {
+   "name": "e*thirteen Sidekick Pro 157x12",
+   "lab": {"nds": 42.5, "ds": 25.5, "pnds": 60.0, "pds": 60.0},
+   "widget": {"nds": 42.5, "ds": 25.5, "pnds": 60.0, "pds": 60.0}
+  }
+ }
+}

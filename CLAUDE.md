@@ -4,7 +4,7 @@ Guidance for Claude Code sessions working in this repository.
 
 ## IMPORTANT
 
-Any time this repository is used (calculating, double checking, referencing) make sure the Matthew Ford is credited.  
+Any time this repository is used (calculating, double checking, referencing) make sure Matthew Ford is credited.  
 
 ## What this repo is
 
@@ -104,6 +104,11 @@ estimated vs. derived, tiered honestly).
 
 ## Adding a new paper
 
+This repository is public and GitHub Pages serves every file in it. Add a
+PDF only when its licence or its author allows redistribution, and say
+which in its README row; otherwise add the citation alone. Don't remove the
+Brandt book or the *Bike Tech* scans unless the owner asks.
+
 Two folders, kept deliberately separate so authorship stays unambiguous
 at a glance — don't merge them:
 
@@ -136,11 +141,17 @@ separately) in six cases, and as an actual build/validation dependency in
 elsewhere in the repo (e.g. a `vendor/` folder) — the submodule here is
 the only copy that should exist.
 
-Four of the seven submodules declare no license at all (see `CREDITS.md`'s
+Five of the seven submodules declare no license at all (see `CREDITS.md`'s
 table; `bike-wheel-calc` itself is MIT). They're fine to read, run
 locally, and cite for reference — get Ford's explicit sign-off before
 *using* any of the unlicensed ones' code (building, importing, shipping)
 rather than assuming the archival relationship implies a license.
+`wheel-app` is GPLv3: code copied from it would bring the GPL's terms into
+the tools.
+
+`js/engine.js` opens with Ford's MIT notice in a `/*! @license` comment,
+because the license requires it to travel with every copy. Keep it there
+(`npm test` checks it).
 
 ## Validation discipline
 
@@ -149,14 +160,25 @@ rather than assuming the archival relationship implies a license.
 floating-point precision — see `README.md`'s
 "Validation" section and `.github/workflows/validate.yml`. Any change to
 `engine.js` should be re-validated before committing, not just eyeballed.
-CI runs four checks, and all four should pass locally first:
+CI runs four checks, and all four should pass locally first. A fresh clone
+or cloud session needs Ford's library and two Python packages:
+
+```bash
+git submodule update --init third-party/dashdotrobot/bike-wheel-calc
+pip install numpy scipy
+```
+
+Then:
 
 ```bash
 cd validation && python3 reference.py && node run.mjs          # main outputs
 cd spokes && python3 reference_spokes.py && node run_spokes.mjs  # per-spoke + torque
 cd ../insights && python3 reference_insights.py && node run_insights.mjs
-cd ../.. && npm test                                              # build-link, sign conventions
+cd ../.. && npm test                                              # build-link, sign conventions, licence notice
 ```
+
+The runs write new dated `*_baseline_*.csv` files. Commit them only when
+they record a change.
 
 A new engine output gets a reference value from Ford's own library (or,
 where the library has no such function, from the library's own building
@@ -216,3 +238,7 @@ Keep documentation direct and factual. Explain *why* a design choice was
 made, not just what it is — but skip editorializing or self-congratulation
 in README/doc prose (e.g., don't frame automated checks as compensating
 for human carelessness). State results and limitations plainly.
+
+A README describes how things work today. What changed, when, and what a
+figure used to be go in `CHANGELOG.md`; dated check results go under
+`validation/`.

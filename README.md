@@ -73,6 +73,7 @@ test/build-link.test.js   Tests for that link format (npm test)
 test/share-text.test.js   Tests for the "Copy result" wording (npm test)
 test/my-wheel.test.js     Tests for the "My wheel" record (npm test)
 test/spokes.test.js       Sign conventions of the per-spoke output (npm test)
+test/license.test.js      engine.js carries Ford's full MIT notice (npm test)
 validation/reference.py   Computes ground-truth values via bike-wheel-calc
 validation/run.mjs        Runs engine.js on the same inputs, diffs, PASS/FAIL
 validation/hub_catalogue.json   The hub geometries used as the test matrix
@@ -84,10 +85,17 @@ validation/29in-hub-check-2026-10-24/   One-off: all 30 hubs at 29", both tools 
 validation/tool-check-2026-10-24/       One-off: both live tools vs Ford's library, 380 builds
 validation/input-check-2026-11-10/      One-off: where each input comes from, and how much each moves results
 validation/simulator-check-2026-11-11/  One-off: engine vs Ford's public wheel simulator (bicyclewheel.info)
+validation/tool-check-2026-12-14/, -12-21/  One-off: both live tools vs Ford's library, 1,280 builds each
+validation/input-check-2026-12-21/      One-off: inputs traced to sources (Chris King 157 correction)
+validation/tool-check-2026-12-22/       One-off: the same 1,280 builds, every hub's printed numbers, and the live pages
+validation/independent-check-2026-12-22/  One-off: strength and stiffness by a separate method, without Ford's code
+validation/input-check-2026-12-22/      One-off: inputs re-read at their sources, including Ford's rim table
+validation/hub-source-check-2026-12-22/  One-off: published sources for the 16 hubs that had none on record
+validation/hub-double-check-2026-12-22/  One-off: all 30 hubs read again, each with a second source where one was found
 papers/                    Matthew Ford's own published papers, cited (see its README)
 literature/                Wheel papers by other authors, plus the Bike Tech archive
 literature/patents/        Patents on wheel truing and tensioning machines (not used by the engine)
-.github/workflows/validate.yml   Runs the validation on every push, automatically
+.github/workflows/validate.yml   Runs the validation on pushes and pull requests to main
 ```
 
 ## Validation
@@ -111,14 +119,22 @@ more than floating-point noise:
   builds it from the library's own `ModeMatrix` (fully-discrete spokes,
   lateral/radial coupled) and `Spoke.calc_tension_change`.
 
-**Current result: all 120 hub-setup rows pass.** Every metric agrees to
-within 3.2 × 10⁻¹³%, except discrete `T_c` at 1.2 × 10⁻⁹% (and `F_taco`,
-which uses it, at 5.8 × 10⁻¹⁰%): the library function
-solves that eigenproblem with scipy's general `eig()`, which scatters by
-that much from a symmetric solver (`eigh`) on the same matrices, and
-`engine.js` agrees with `eigh` to about 10⁻¹²%. `run.mjs` allows 10⁻⁷% for
-that one metric. See `validation/validation_baseline_2026-11-11.csv` for the
-full row-by-row comparison.
+**Current result (2026-12-23): all 120 hub-setup rows pass.** Every metric
+agrees to within 3.9 × 10⁻¹³%, except discrete `T_c` at 1.7 × 10⁻¹⁰% (and
+`F_taco`, which uses it, at 7.7 × 10⁻¹¹%): the library function solves that
+eigenproblem with scipy's general `eig()`, which scatters from a symmetric
+solver (`eigh`) on the same matrices, and `engine.js` agrees with `eigh` to
+about 10⁻¹²%. `run.mjs` allows 10⁻⁷% for that one metric. See
+`validation/validation_baseline_2026-12-23.csv` for the full row-by-row
+comparison, and `validation/README.md` for every dated check.
+
+**A second method.** The checks above compare the engine with Ford's library,
+so they could not show a mistake the two share. In
+`validation/independent-check-2026-12-22/` the same wheels are worked out as
+an ordinary beam-and-rod frame, with none of Ford's code or method: over 380
+builds lateral strength and lateral stiffness agree within 0.02%, radial
+strength within 0.3% and radial stiffness within 0.8%, and the gaps shrink to
+about 0.01% or less when the engine's 24 rim modes are raised to 96.
 
 **The rim the checks use** (`rim_constants` in `hub_catalogue.json`) is the
 one both tools use for every build: the DT Swiss TK540 as measured by
@@ -151,21 +167,29 @@ values were 534 / 559 / 600 / 667 mm, with no source recorded; the dated
 baselines up to 2026-11-10 were run on them.
 
 **Hub dimensions.** `validation/hub_catalogue.json` holds the same 30 hubs
-as both tools. 14 of them were read from manufacturer documents: KOM, Hope,
-DT Swiss, DMR, OneUp, e*thirteen (two each) and Chris King
-([Boost 148 Centerlock](https://chrisking.com/products/boost-centerlock-rear),
-[Super Boost 157 Centerlock](https://chrisking.com/products/superboost-centerlock-rear)).
-wheel-comparison-widget2's README lists every document with its link
-("Primary source documents"). The other 16 have no source file recorded.
-The CK Centerlock 157x12 moved to its Chris King page's figures on
-2026-12-21 (`validation/input-check-2026-12-21/`).
+as both tools. The figures come from the makers' own documents for 27 of them.
+The two Hadley hubs come from Balle Racing, the shop that sells them online,
+because Hadley has no website of its own. The DT Swiss 350 148 comes from a
+published hub chart and two shops, because DT Swiss keeps its figures in a
+spoke calculator behind its terms of use. wheel-comparison-widget2's README
+lists every document with its link ("Primary source documents").
 
-This runs automatically on every push via GitHub Actions
-(`.github/workflows/validate.yml`) — not as a manual step someone has to
-remember. That automation is the actual fix for the drift problem this
-repo exists to solve: a hand-run check only catches drift if someone
-happens to run it; a check that runs on every commit catches it every
-time, whether anyone asks or not.
+`validation/hub-double-check-2026-12-22/` compares all 30, hub by hub, with a
+first source and, for 23 of them, a second one. DMR no longer has a page for
+the Zone 148, so that one was checked against three shops.
+
+The CK Centerlock 157x12 uses the figures in Chris King's Gen 4 manual
+([page 21](https://cdn.shopify.com/s/files/1/2920/2114/files/Chrisking_Boost_manual_r2.pdf?v=1738712697#page=21):
+28.8 mm drive side, 40.3 mm non-drive side). Chris King's product page for the
+same hub says 28.6 and 42.6. The check above sets out both and what the
+difference is worth.
+
+This runs automatically on every push to `main` and every pull request via
+GitHub Actions (`.github/workflows/validate.yml`) — not as a manual step
+someone has to remember. That automation is the actual fix for the drift
+problem this repo exists to solve: a hand-run check only catches drift if
+someone happens to run it; a check that runs on every pull request and every push
+to `main` does not depend on that.
 
 **Per-spoke output** (`calc(..., { spokes: true })`, `spokeTensions`,
 `firstSlackCombined`, used by the Lab's spoke ring and load envelope) has
@@ -174,19 +198,14 @@ rim with `ModeMatrix.F_ext` at each of the four load points of one lacing
 period and reads every spoke's change with `Spoke.calc_tension_change`;
 it also applies a sideways and a straight-down load together, in one
 `F_ext` call, at 13 angles. `run_spokes.mjs` compares all of it with the
-engine. Current result, 120 builds: every spoke's tension change agrees to
-a relative 5 × 10⁻¹⁴, combined-load first slack to 3 × 10⁻¹³%, and the
-pure directions reproduce `F_rad` and `F_lat`. The same script also sweeps
-the load point across a whole lacing period in 32 steps: no build slackens
-a spoke sooner with the load between spokes than at a spoke, so loading at
-spoke points (as `F_lat`, `F_rad` and the envelope do) is the worst case.
-Latest run, 2026-11-11 (TK540 rim, sourced ERDs): all 120 builds pass, worst
-differences 3.4 × 10⁻¹⁴ (per-spoke tension change, relative) and
-3.6 × 10⁻¹³% (combined-load first slack); see
-`validation/spokes/spokes_baseline_2026-11-11.csv`. The figures above are
-from the first run, `spokes_baseline_2026-10-31.csv`, on the earlier
-placeholder rim. Adding the option left every existing output unchanged:
-`run.mjs` reproduced `validation_baseline_2026-10-25.csv` byte for byte.
+engine. Current result (2026-12-23), 120 builds: all pass; every spoke's
+tension change agrees to a relative 3.3 × 10⁻¹⁴, combined-load first slack
+to 3.6 × 10⁻¹³%, and the pure directions reproduce `F_rad` and `F_lat` (see
+`validation/spokes/spokes_baseline_2026-12-23.csv`). The same script also
+sweeps the load point across a whole lacing period in 32 steps: no build
+slackens a spoke sooner with the load between spokes than at a spoke, so
+loading at spoke points (as `F_lat`, `F_rad` and the envelope do) is the
+worst case.
 
 **Torque (pedal and brake)**, added 2026-11-07 for the Lab's TORSION tab:
 the per-spoke output also carries each spoke's tension change per newton
@@ -201,14 +220,10 @@ radial load (rider weight) at the same point. In the rigid-hub model it
 makes no difference whether the torque enters at the cassette or at the
 rotor. `reference_spokes.py` checks it against the library with the radial
 and tangential components applied together in one `F_ext` call, both
-torque directions, with and without a 60 kgf radial load. First result,
-120 builds: tangential tension changes agree to a relative 5 × 10⁻¹⁴ and
-first-slack torque to 8 × 10⁻¹³%; the library's own lowest spoke tension
-at that torque is zero to 4 × 10⁻¹⁵ of the DS tension. Those figures are
-from the first torque run, `validation/spokes/spokes_baseline_2026-11-07.csv`
-(placeholder rim); `run.mjs`'s main outputs were unchanged by it. Latest
-run, 2026-11-11 (TK540 rim, sourced ERDs): all 120 builds pass, first-slack
-torque within 6.6 × 10⁻¹³% (`spokes_baseline_2026-11-11.csv`).
+torque directions, with and without a 60 kgf radial load. Current result
+(2026-12-23), 120 builds: all pass; first-slack torque agrees to
+7.1 × 10⁻¹³%, and the library's own lowest spoke tension at that torque is
+zero to 4 × 10⁻¹⁵ of the DS tension.
 
 **Insight outputs**, added 2026-11-06 for the Lab's INSIGHTS and TORSION
 tabs, have their own check in `validation/insights/`: wind-up stiffness
@@ -217,8 +232,8 @@ tabs, have their own check in `validation/insights/`: wind-up stiffness
 length (`nSP_rad`, `nSP_lat`), lateral stiffness across spoke tension
 (tension softening), and the smeared buckling tension of each buckling shape
 n = 2..6 (`T_c_modes`). `reference_insights.py` computes them with the
-library and `run_insights.mjs` compares. Result on 2026-11-11: 1,740
-comparisons, worst difference 2.1 × 10⁻¹³%. `validation/insights/README.md`
+library and `run_insights.mjs` compares. Current result (2026-12-23): 1,740
+comparisons, worst difference 1.8 × 10⁻¹³%. `validation/insights/README.md`
 lists the source of each output and two gaps in the library that the
 reference script fills.
 
@@ -363,5 +378,7 @@ tools check it with `parse()` when they read it.
 `bike-wheel-calc`, MIT-licensed, included unmodified as a git submodule.
 `js/engine.js` is a derivative port of that same work and carries the
 same MIT terms.
-Everything else in this repo (validation scripts, this README) is
-© PostMillennium MTB, 2026.
+The validation scripts, tests and documentation written for this repo are
+© PostMillennium MTB, 2026. The PDFs under `papers/` and `literature/`
+belong to their authors and publishers, and each submodule keeps its own
+terms (see [`CREDITS.md`](./CREDITS.md)).

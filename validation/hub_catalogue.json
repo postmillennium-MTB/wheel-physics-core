@@ -76,8 +76,8 @@
    "std": 148,
    "ds": 25,
    "nds": 38,
-   "pds": 56,
-   "pnds": 50
+   "pds": 50,
+   "pnds": 56
   },
   {
    "name": "h20 Hadley 148x12",
@@ -114,10 +114,10 @@
   {
    "name": "h28 DT Swiss 350 6-Bolt 148x12",
    "std": 148,
-   "ds": 23.3,
+   "ds": 23.4,
    "nds": 36.6,
-   "pds": 52,
-   "pnds": 58
+   "pds": 50.5,
+   "pnds": 60
   },
   {
    "name": "h30 e*thirteen Sidekick 148x12",
@@ -154,8 +154,8 @@
   {
    "name": "h7 CK Centerlock 157x12",
    "std": 157,
-   "ds": 28.6,
-   "nds": 42.6,
+   "ds": 28.8,
+   "nds": 40.3,
    "pds": 57.4,
    "pnds": 57.4
   },
@@ -178,7 +178,7 @@
   {
    "name": "h13 I9 Hydra Centerlock 157x12",
    "std": 157,
-   "ds": 28,
+   "ds": 29,
    "nds": 43,
    "pds": 60,
    "pnds": 49
@@ -196,8 +196,8 @@
    "std": 157,
    "ds": 29.5,
    "nds": 42.5,
-   "pds": 56,
-   "pnds": 50
+   "pds": 50,
+   "pnds": 56
   },
   {
    "name": "h19 Hadley 157x12",

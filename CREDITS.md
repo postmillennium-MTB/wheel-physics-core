@@ -41,7 +41,7 @@ after cloning to pull them all in.
 | `bmd2016` | Paper + code, "Buckling of the Bicycle Wheel," Bicycle and Motorcycle Dynamics Symposium 2016 | **none declared** |
 | `phd-thesis` | Full PhD dissertation + all supporting code, data, and figures | **none declared** |
 
-**License note:** four of these seven repos declare no license at all,
+**License note:** five of these seven repos declare no license at all,
 meaning GitHub's default (all rights reserved, viewable but not
 redistributable without permission) technically applies. They're linked
 here as submodules — a pointer to Ford's own public repo, not a copy of
@@ -70,5 +70,5 @@ newsletter — scanned and hosted by
 [bulgier.net](http://bulgier.net/pics/bike/Articles/Bike_Tech/), mirrored
 here for durability. Includes Price & Akers (1985), "Stiffness
 Characteristics of Bicycle Wheels," a paper widely cited elsewhere in this
-repo's literature but previously unavailable as a PDF anywhere online.
-See `bike-tech-archive/README.md` for the full issue index.
+repo's literature. See `bike-tech-archive/README.md` for the full issue
+index.
