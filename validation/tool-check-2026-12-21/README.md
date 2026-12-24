@@ -11,15 +11,17 @@ It repeats `../tool-check-2026-12-14/` with the same scripts and the same
 themselves (rim, ERDs, spokes, hub dimensions) are traced in the companion
 check, `../input-check-2026-12-21/`.
 
-> **Superseded later the same day.** This check ran before the CK
-> Centerlock 157x12 moved to Chris King's published flange offsets (DS 28.6,
-> NDS 42.6 mm; core #35, Lab #51, widget #33, all merged 2026-12-21). The
-> pass results stand; the default-pair figures below (52.5 kgf, +19.6%
-> lateral strength, K_lat 161.8 N/mm) describe the old CK 157 entry. Since
-> then the default pair is 43.9 / 50.5 kgf (+15.0%) and K_lat 130.2 / 172.2
-> N/mm (+32.3%). The same 1,280 builds re-run on 2026-12-22 with the
-> corrected entry still pass in both tools, worst 9.6e-10% (discrete T_c);
-> only the CK 157 row of `accuracy_29in_by_hub.csv` changes.
+> **The CK Centerlock 157x12 changed twice after this check, and is back
+> where it was.** This check ran with the entry at 28.8 / 40.3 mm (DS / NDS).
+> Later on 2026-12-21 the tools moved to the figures on Chris King's product
+> page (28.6 / 42.6; core #35, Lab #51, widget #33), which put the default
+> pair at 43.9 / 50.5 kgf (+15.0%) and K_lat at 130.2 / 172.2 N/mm (+32.3%).
+> The same 1,280 builds re-run on 2026-12-22 with that entry still passed in
+> both tools, worst 9.6e-10% (discrete T_c); only the CK 157 row of
+> `accuracy_29in_by_hub.csv` changed. The tools have since gone back to
+> 28.8 / 40.3, the figures in Chris King's Gen 4 manual (core #42, see
+> `../hub-double-check-2026-12-22/`), so the default-pair figures below
+> (52.5 kgf, +19.6% lateral strength, K_lat 161.8 N/mm) are current again.
 
 ## In plain words
 
