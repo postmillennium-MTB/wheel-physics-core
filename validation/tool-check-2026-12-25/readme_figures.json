@@ -1,0 +1,378 @@
+{
+ "catalogue": [
+  {
+   "hub": "h1 Onyx MFU 148x12",
+   "ratio": 62.4,
+   "K_lat": 132.2,
+   "K_rad": 5248,
+   "T_c": 309.7
+  },
+  {
+   "hub": "h5 Spank Hex J-Type 148x12",
+   "ratio": 68.1,
+   "K_lat": 139.9,
+   "K_rad": 5257,
+   "T_c": 330.2
+  },
+  {
+   "hub": "h6 CK Centerlock 148x12",
+   "ratio": 66.4,
+   "K_lat": 133.6,
+   "K_rad": 5257,
+   "T_c": 316.2
+  },
+  {
+   "hub": "h8 Project 321 G3 148x12",
+   "ratio": 69.1,
+   "K_lat": 109.9,
+   "K_rad": 5270,
+   "T_c": 272.2
+  },
+  {
+   "hub": "h10 I9 Hydra Mountain 6-Bolt 148x12",
+   "ratio": 66.2,
+   "K_lat": 144.2,
+   "K_rad": 5253,
+   "T_c": 337.1
+  },
+  {
+   "hub": "h12 I9 Hydra Centerlock 148x12",
+   "ratio": 62.2,
+   "K_lat": 144.8,
+   "K_rad": 5247,
+   "T_c": 334.7
+  },
+  {
+   "hub": "h14 I9 1/1 Mountain 6-Bolt 148x12",
+   "ratio": 62.5,
+   "K_lat": 134.4,
+   "K_rad": 5258,
+   "T_c": 314.6
+  },
+  {
+   "hub": "h15 Hope Pro5 6-Bolt 148x12",
+   "ratio": 64.9,
+   "K_lat": 124.3,
+   "K_rad": 5263,
+   "T_c": 297
+  },
+  {
+   "hub": "h17 Erase MTB IS V2 148x12",
+   "ratio": 65.9,
+   "K_lat": 143.3,
+   "K_rad": 5246,
+   "T_c": 334.8
+  },
+  {
+   "hub": "h20 Hadley 148x12",
+   "ratio": 62.2,
+   "K_lat": 133.7,
+   "K_rad": 5255,
+   "T_c": 313
+  },
+  {
+   "hub": "h21 OneUp 148x12",
+   "ratio": 60.7,
+   "K_lat": 137.5,
+   "K_rad": 5246,
+   "T_c": 318.4
+  },
+  {
+   "hub": "h23 KOM Xeno 148x12",
+   "ratio": 77.2,
+   "K_lat": 105.9,
+   "K_rad": 5256,
+   "T_c": 268.4
+  },
+  {
+   "hub": "h27 DMR Zone Centerlock 148x12",
+   "ratio": 55.6,
+   "K_lat": 133.7,
+   "K_rad": 5256,
+   "T_c": 306.1
+  },
+  {
+   "hub": "h28 DT Swiss 350 6-Bolt 148x12",
+   "ratio": 63.9,
+   "K_lat": 133.4,
+   "K_rad": 5254,
+   "T_c": 313.5
+  },
+  {
+   "hub": "h30 e*thirteen Sidekick 148x12",
+   "ratio": 55.6,
+   "K_lat": 134.4,
+   "K_rad": 5260,
+   "T_c": 307.7
+  },
+  {
+   "hub": "h2 Onyx 157x12",
+   "ratio": 66.6,
+   "K_lat": 164.9,
+   "K_rad": 5230,
+   "T_c": 379.1
+  },
+  {
+   "hub": "h3 Onyx Vesper 157x12",
+   "ratio": 65.8,
+   "K_lat": 162.3,
+   "K_rad": 5226,
+   "T_c": 372.9
+  },
+  {
+   "hub": "h4 Spank Hex J-Type 157x12",
+   "ratio": 75.2,
+   "K_lat": 164.5,
+   "K_rad": 5243,
+   "T_c": 386.2
+  },
+  {
+   "hub": "h7 CK Centerlock 157x12",
+   "ratio": 71.8,
+   "K_lat": 165.5,
+   "K_rad": 5239,
+   "T_c": 385.3
+  },
+  {
+   "hub": "h9 Project 321 G3 157x12",
+   "ratio": 83.2,
+   "K_lat": 122.1,
+   "K_rad": 5263,
+   "T_c": 303.3
+  },
+  {
+   "hub": "h11 I9 Hydra 6-Bolt 157x12",
+   "ratio": 71.1,
+   "K_lat": 169.6,
+   "K_rad": 5238,
+   "T_c": 393.6
+  },
+  {
+   "hub": "h13 I9 Hydra Centerlock 157x12",
+   "ratio": 68.2,
+   "K_lat": 177.7,
+   "K_rad": 5228,
+   "T_c": 407.7
+  },
+  {
+   "hub": "h16 Hope Pro5 6-Bolt 157x12",
+   "ratio": 68.6,
+   "K_lat": 156.9,
+   "K_rad": 5245,
+   "T_c": 365
+  },
+  {
+   "hub": "h18 Erase MTB IS V2 157x12",
+   "ratio": 69.6,
+   "K_lat": 177.2,
+   "K_rad": 5227,
+   "T_c": 407.7
+  },
+  {
+   "hub": "h19 Hadley 157x12",
+   "ratio": 66.6,
+   "K_lat": 167.6,
+   "K_rad": 5240,
+   "T_c": 385.2
+  },
+  {
+   "hub": "h22 OneUp 157x12",
+   "ratio": 74.3,
+   "K_lat": 132.2,
+   "K_rad": 5248,
+   "T_c": 318.6
+  },
+  {
+   "hub": "h24 KOM Xeno 157x12",
+   "ratio": 80.2,
+   "K_lat": 137,
+   "K_rad": 5239,
+   "T_c": 331.5
+  },
+  {
+   "hub": "h26 DMR Zone Centerlock 157x12",
+   "ratio": 61.3,
+   "K_lat": 157.6,
+   "K_rad": 5242,
+   "T_c": 359.2
+  },
+  {
+   "hub": "h29 DT Swiss 350 6-Bolt 157x12",
+   "ratio": 67.9,
+   "K_lat": 166.4,
+   "K_rad": 5236,
+   "T_c": 383.7
+  },
+  {
+   "hub": "h31 e*thirteen Sidekick Pro 157x12",
+   "ratio": 60.4,
+   "K_lat": 167,
+   "K_rad": 5242,
+   "T_c": 377.4
+  }
+ ],
+ "K_lat_range": {
+  "148": [
+   105.9,
+   144.8
+  ],
+  "157": [
+   122.1,
+   177.7
+  ]
+ },
+ "ratio_by_size": [
+  {
+   "538": 71.87,
+   "567": 71.83,
+   "605": 71.78,
+   "649": 71.74,
+   "hub": "h7 CK Centerlock 157x12"
+  },
+  {
+   "538": 83.25,
+   "567": 83.22,
+   "605": 83.19,
+   "649": 83.16,
+   "hub": "h9 Project 321 G3 157x12"
+  },
+  {
+   "538": 55.66,
+   "567": 55.62,
+   "605": 55.58,
+   "649": 55.53,
+   "hub": "h27 DMR Zone Centerlock 148x12"
+  }
+ ],
+ "default_pair": {
+  "F_lat": [
+   43.92382465157758,
+   52.51614607549231
+  ],
+  "lead_pct": 19.561869878301042,
+  "K_lat": [
+   130.18218875238793,
+   161.79592616876496
+  ],
+  "stiffer_pct": 24.284226374859696
+ },
+ "shapley": {
+  "spread": 4.954474151172494,
+  "offset_split": 3.6378472727422704,
+  "gap": 8.592321423914754
+ },
+ "sweep": [
+  {
+   "t": 90,
+   "F148": 34.28,
+   "F157": 40.76,
+   "lead_pct": 18.9,
+   "used148_pct": 23.5
+  },
+  {
+   "t": 95,
+   "F148": 35.97,
+   "F157": 42.79,
+   "lead_pct": 19,
+   "used148_pct": 24.8
+  },
+  {
+   "t": 100,
+   "F148": 37.62,
+   "F157": 44.8,
+   "lead_pct": 19.1,
+   "used148_pct": 26.1
+  },
+  {
+   "t": 105,
+   "F148": 39.25,
+   "F157": 46.77,
+   "lead_pct": 19.2,
+   "used148_pct": 27.4
+  },
+  {
+   "t": 110,
+   "F148": 40.84,
+   "F157": 48.72,
+   "lead_pct": 19.3,
+   "used148_pct": 28.7
+  },
+  {
+   "t": 115,
+   "F148": 42.4,
+   "F157": 50.63,
+   "lead_pct": 19.4,
+   "used148_pct": 30
+  },
+  {
+   "t": 120,
+   "F148": 43.92,
+   "F157": 52.52,
+   "lead_pct": 19.6,
+   "used148_pct": 31.3
+  },
+  {
+   "t": 125,
+   "F148": 45.41,
+   "F157": 54.36,
+   "lead_pct": 19.7,
+   "used148_pct": 32.6
+  },
+  {
+   "t": 130,
+   "F148": 46.87,
+   "F157": 56.18,
+   "lead_pct": 19.9,
+   "used148_pct": 33.9
+  },
+  {
+   "t": 135,
+   "F148": 48.28,
+   "F157": 57.96,
+   "lead_pct": 20,
+   "used148_pct": 35.2
+  },
+  {
+   "t": 140,
+   "F148": 49.66,
+   "F157": 59.7,
+   "lead_pct": 20.2,
+   "used148_pct": 36.5
+  }
+ ],
+ "kom32_TcDS_kgf": 263.2066399908892,
+ "thin_nds": [
+  {
+   "dNDS": 2,
+   "F_lat": 37.6,
+   "K_lat": 133.6
+  },
+  {
+   "dNDS": 1.5,
+   "F_lat": 40.5,
+   "K_lat": 97.9
+  },
+  {
+   "dNDS": 1.2,
+   "F_lat": 43.3,
+   "K_lat": 80.5
+  }
+ ],
+ "dh": [
+  {
+   "hub": "KOM Xeno DH 157",
+   "ratio": 97.2,
+   "K_lat": 156.5
+  },
+  {
+   "hub": "Hope Pro5 150 DH",
+   "ratio": 100.2,
+   "K_lat": 148
+  },
+  {
+   "hub": "Hope Pro5 148 DH",
+   "ratio": 100.2,
+   "K_lat": 114.9
+  }
+ ]
+}

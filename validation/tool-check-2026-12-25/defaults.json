@@ -1,0 +1,277 @@
+{
+ "lab_390": {
+  "hash": "#compare&h1=h6&h2=h7&w1=29&td1=120&ns=32",
+  "text": "Spokes\n28\n32\n36\nRim\n26\"\n27.5\"\n29\"\n32\"\nRider+bike\n181 lb · 82 kg\nSpoke tension\n120 kgf\nlateral strength peaks at 247 (148) · 286 (157) kgf\nRim offset\n0mm\nMY WHEEL\nIs one of these your hub? Save it, kept in this browser only:\nCK Centerlock 148x12\nCK Centerlock 157x12\n",
+  "bottom": "THE BOTTOM LINE — THIS BUILD\n+20\nSTRONGER\n157mm Super Boost (52.5 kgf) vs 148mm Boost (43.9 kgf) lateral strength — and 8 more symmetrical (72 vs 66 tension balance).\nQuick compare →\n14",
+  "sizes": {
+   "26\"": {
+    "hash": "#compare&h1=h6&h2=h7&w1=26&td1=120&ns=32",
+    "tension": "120 kgf",
+    "bottom": [
+     "60.6",
+     "51.0"
+    ]
+   },
+   "27.5\"": {
+    "hash": "#compare&h1=h6&h2=h7&w1=27.5&td1=120&ns=32",
+    "tension": "120 kgf",
+    "bottom": [
+     "56.9",
+     "47.8"
+    ]
+   },
+   "32\"": {
+    "hash": "#compare&h1=h6&h2=h7&w1=32&td1=120&ns=32",
+    "tension": "120 kgf",
+    "bottom": [
+     "47.9",
+     "39.8"
+    ]
+   },
+   "29\"": {
+    "hash": "#compare&h1=h6&h2=h7&w1=29&td1=120&ns=32",
+    "tension": "120 kgf",
+    "bottom": [
+     "52.5",
+     "43.9"
+    ]
+   }
+  },
+  "ranges": [
+   [
+    "40",
+    "140",
+    "1",
+    "82"
+   ],
+   [
+    "80",
+    "125",
+    "5",
+    "120"
+   ],
+   [
+    "0",
+    "4",
+    "0.5",
+    "0"
+   ],
+   [
+    "0",
+    "52.51614607549233",
+    "0.1",
+    "0"
+   ],
+   [
+    "0",
+    "297",
+    "1",
+    "171"
+   ]
+  ],
+  "errors": []
+ },
+ "widget_390": {
+  "hash": "",
+  "selects": [
+   "g-modes=24",
+   "g-ns=32",
+   "s-hub-a=h6",
+   "s-hub-b=h7",
+   "tds148=120",
+   "hub148=h6",
+   "spk148ds=2.0",
+   "spk148nds=2.0",
+   "tds157=120",
+   "hub157=h7",
+   "spk157ds=2.0",
+   "spk157nds=2.0"
+  ],
+  "inputs": [
+   "g-eil=260",
+   "g-eir=211",
+   "g-gj=75",
+   "g-ea=7.2"
+  ],
+  "verdict": [
+   "43.9kgf\n157x12",
+   "52.5kgf\n157x12",
+   "29″ · 32H · 120 kgf DS · same rim both sides · drive-side bracing 4.63° (148x12) vs 5.55° (157x12)\nExplore why in the Lab →"
+  ],
+  "sizes": {
+   "26": {
+    "buttons": 2,
+    "hash": "",
+    "tds": [
+     "120",
+     "120"
+    ]
+   },
+   "29": {
+    "buttons": 2,
+    "hash": "",
+    "tds": [
+     "120",
+     "120"
+    ]
+   },
+   "32": {
+    "buttons": 2,
+    "hash": "",
+    "tds": [
+     "120",
+     "120"
+    ]
+   },
+   "27.5": {
+    "buttons": 2,
+    "hash": "",
+    "tds": [
+     "120",
+     "120"
+    ]
+   }
+  },
+  "errors": []
+ },
+ "lab_1280": {
+  "hash": "#compare&h1=h6&h2=h7&w1=29&td1=120&ns=32",
+  "text": "Spokes\n28\n32\n36\nRim\n26\"\n27.5\"\n29\"\n32\"\nRider+bike\n181 lb · 82 kg\nSpoke tension\n120 kgf\nlateral strength peaks at 247 (148) · 286 (157) kgf\nRim offset\n0mm\nMY WHEEL\nIs one of these your hub? Save it, kept in this browser only:\nCK Centerlock 148x12\nCK Centerlock 157x12\n",
+  "bottom": "THE BOTTOM LINE — THIS BUILD\n+20\nSTRONGER\n157mm Super Boost (52.5 kgf) vs 148mm Boost (43.9 kgf) lateral strength — and 8 more symmetrical (72 vs 66 tension balance).\nQuick compare →\n14",
+  "sizes": {
+   "26\"": {
+    "hash": "#compare&h1=h6&h2=h7&w1=26&td1=120&ns=32",
+    "tension": "120 kgf",
+    "bottom": [
+     "60.6",
+     "51.0"
+    ]
+   },
+   "27.5\"": {
+    "hash": "#compare&h1=h6&h2=h7&w1=27.5&td1=120&ns=32",
+    "tension": "120 kgf",
+    "bottom": [
+     "56.9",
+     "47.8"
+    ]
+   },
+   "32\"": {
+    "hash": "#compare&h1=h6&h2=h7&w1=32&td1=120&ns=32",
+    "tension": "120 kgf",
+    "bottom": [
+     "47.9",
+     "39.8"
+    ]
+   },
+   "29\"": {
+    "hash": "#compare&h1=h6&h2=h7&w1=29&td1=120&ns=32",
+    "tension": "120 kgf",
+    "bottom": [
+     "52.5",
+     "43.9"
+    ]
+   }
+  },
+  "ranges": [
+   [
+    "40",
+    "140",
+    "1",
+    "82"
+   ],
+   [
+    "80",
+    "125",
+    "5",
+    "120"
+   ],
+   [
+    "0",
+    "4",
+    "0.5",
+    "0"
+   ],
+   [
+    "0",
+    "52.51614607549233",
+    "0.1",
+    "0"
+   ],
+   [
+    "0",
+    "297",
+    "1",
+    "171"
+   ]
+  ],
+  "errors": []
+ },
+ "widget_1280": {
+  "hash": "#w1=29&w2=29&h1=h6&h2=h7&s1=2.0&s2=2.0&s3=2.0&s4=2.0&eil=260&eir=211&gj=75&ea=7.2&nn=24&td1=120&td2=120&ns=32&th=dmc12&adv=0&sm=0",
+  "selects": [
+   "g-modes=24",
+   "g-ns=32",
+   "s-hub-a=h1",
+   "s-hub-b=h1",
+   "tds148=120",
+   "hub148=h6",
+   "spk148ds=2.0",
+   "spk148nds=2.0",
+   "tds157=120",
+   "hub157=h7",
+   "spk157ds=2.0",
+   "spk157nds=2.0"
+  ],
+  "inputs": [
+   "g-eil=260",
+   "g-eir=211",
+   "g-gj=75",
+   "g-ea=7.2"
+  ],
+  "verdict": [
+   "79.7kgf\nAverage radial tension",
+   "98.9kgf\n157x12",
+   "86.1kgf\nAverage radial tension",
+   "102.0kgf\nCompare two at random",
+   "43.9 kgf\n157",
+   "52.5 kgf\n29″ · 32H · 120 kgf DS · same rim both sides",
+   "kgf · 148\n52.5",
+   "kgf · 157\n148"
+  ],
+  "sizes": {
+   "26": {
+    "buttons": 2,
+    "hash": "#w1=26&w2=26&h1=h6&h2=h7&s1=2.0&s2=2.0&s3=2.0&s4=2.0&eil=260&eir=211&gj=75&ea=7.2&nn=24&td1=120&td2=120&ns=32&th=dmc12&adv=0&sm=0",
+    "tds": [
+     "120",
+     "120"
+    ]
+   },
+   "29": {
+    "buttons": 2,
+    "hash": "#w1=29&w2=29&h1=h6&h2=h7&s1=2.0&s2=2.0&s3=2.0&s4=2.0&eil=260&eir=211&gj=75&ea=7.2&nn=24&td1=120&td2=120&ns=32&th=dmc12&adv=0&sm=0",
+    "tds": [
+     "120",
+     "120"
+    ]
+   },
+   "32": {
+    "buttons": 2,
+    "hash": "#w1=32&w2=32&h1=h6&h2=h7&s1=2.0&s2=2.0&s3=2.0&s4=2.0&eil=260&eir=211&gj=75&ea=7.2&nn=24&td1=120&td2=120&ns=32&th=dmc12&adv=0&sm=0",
+    "tds": [
+     "120",
+     "120"
+    ]
+   },
+   "27.5": {
+    "buttons": 2,
+    "hash": "#w1=27.5&w2=27.5&h1=h6&h2=h7&s1=2.0&s2=2.0&s3=2.0&s4=2.0&eil=260&eir=211&gj=75&ea=7.2&nn=24&td1=120&td2=120&ns=32&th=dmc12&adv=0&sm=0",
+    "tds": [
+     "120",
+     "120"
+    ]
+   }
+  },
+  "errors": []
+ }
+}

@@ -1,0 +1,65 @@
+brand,hub_148,hub_157,spokes,tension_kgf,F_lat_148_kgf,F_lat_157_kgf,strength_gain_pct,K_lat_148_Nmm,K_lat_157_Nmm,stiffness_gain_pct,F_rad_148_kgf,F_rad_157_kgf,F_rad_gain_pct,note
+Onyx,Onyx MFU 148x12,Onyx 157x12,32,120,41.0,48.5,18.3,128.9,161.4,25.2,203.7,215.4,5.7,MFU 148 vs Onyx 157 (same 50 mm flanges)
+Onyx (Vesper),Onyx MFU 148x12,Onyx Vesper 157x12,32,120,41.0,47.6,16.1,128.9,158.8,23.3,203.7,212.8,4.5,MFU 148 vs Vesper 157
+Spank,Spank Hex J-Type 148x12,Spank Hex J-Type 157x12,32,120,46.0,55.0,19.5,136.4,160.7,17.8,217.4,235.8,8.5,
+Chris King,CK Centerlock 148x12,CK Centerlock 157x12,32,120,43.9,52.5,19.6,130.2,161.8,24.3,213.7,228.1,6.8,
+Project 321,Project 321 G3 148x12,Project 321 G3 157x12,32,120,42.0,53.4,27.2,106.4,118.1,11.0,219.7,254.9,16.0,
+Industry Nine Hydra 6-Bolt,I9 Hydra Mountain 6-Bolt 148x12,I9 Hydra 6-Bolt 157x12,32,120,45.3,52.6,16.1,140.7,166.0,17.9,213.1,226.3,6.2,
+Industry Nine Hydra Centerlock,I9 Hydra Centerlock 148x12,I9 Hydra Centerlock 157x12,32,120,42.5,51.4,20.8,141.5,174.1,23.0,202.5,218.7,8.0,
+Industry Nine 1/1 vs Hydra 6-Bolt,I9 1/1 Mountain 6-Bolt 148x12,I9 Hydra 6-Bolt 157x12,32,120,41.3,52.6,27.3,131.1,166.0,26.6,203.4,226.3,11.3,no 1/1 157 in catalogue
+Hope,Hope Pro5 6-Bolt 148x12,Hope Pro5 6-Bolt 157x12,32,120,41.5,48.9,17.7,121.0,153.4,26.8,209.4,219.6,4.9,
+Erase,Erase MTB IS V2 148x12,Erase MTB IS V2 157x12,32,120,45.0,52.4,16.4,139.9,173.6,24.1,213.4,223.6,4.8,
+Hadley,Hadley 148x12,Hadley 157x12,32,120,41.1,48.7,18.7,130.4,164.1,25.8,202.5,215.1,6.2,
+OneUp,OneUp 148x12,OneUp 157x12,32,120,40.5,49.3,21.8,134.2,128.5,-4.3,199.8,234.6,17.4,
+KOM,KOM Xeno 148x12,KOM Xeno 157x12,32,120,46.4,54.4,17.3,102.1,133.1,30.4,241.1,249.0,3.3,
+DMR,DMR Zone Centerlock 148x12,DMR Zone Centerlock 157x12,32,120,36.3,43.4,19.6,130.6,154.3,18.2,185.3,201.4,8.6,
+DT Swiss,DT Swiss 350 6-Bolt 148x12,DT Swiss 350 6-Bolt 157x12,32,120,42.1,49.6,17.8,130.0,162.9,25.3,208.2,219.3,5.4,
+e*thirteen,e*thirteen Sidekick 148x12,e*thirteen Sidekick Pro 157x12,32,120,36.4,43.8,20.4,131.3,163.7,24.7,185.1,198.9,7.4,Sidekick 148 vs Sidekick Pro 157
+Onyx,Onyx MFU 148x12,Onyx 157x12,28,120,37.0,43.7,18.1,112.9,141.1,25.0,188.7,199.7,5.8,MFU 148 vs Onyx 157 (same 50 mm flanges)
+Onyx (Vesper),Onyx MFU 148x12,Onyx Vesper 157x12,28,120,37.0,42.8,15.8,112.9,139.5,23.6,188.7,196.5,4.1,MFU 148 vs Vesper 157
+Spank,Spank Hex J-Type 148x12,Spank Hex J-Type 157x12,28,120,41.3,49.4,19.5,118.6,139.6,17.7,201.1,218.2,8.6,
+Chris King,CK Centerlock 148x12,CK Centerlock 157x12,28,120,39.6,47.3,19.5,113.4,140.8,24.1,198.1,211.6,6.8,
+Project 321,Project 321 G3 148x12,Project 321 G3 157x12,28,120,37.8,48.1,27.2,93.0,103.1,10.9,203.0,235.8,16.1,
+Industry Nine Hydra 6-Bolt,I9 Hydra Mountain 6-Bolt 148x12,I9 Hydra 6-Bolt 157x12,28,120,40.7,47.3,16.1,122.4,144.2,17.8,197.4,209.8,6.3,
+Industry Nine Hydra Centerlock,I9 Hydra Centerlock 148x12,I9 Hydra Centerlock 157x12,28,120,38.2,46.1,20.7,123.7,152.0,22.9,186.8,201.9,8.1,
+Industry Nine 1/1 vs Hydra 6-Bolt,I9 1/1 Mountain 6-Bolt 148x12,I9 Hydra 6-Bolt 157x12,28,120,37.1,47.3,27.2,114.1,144.2,26.5,188.4,209.8,11.4,no 1/1 157 in catalogue
+Hope,Hope Pro5 6-Bolt 148x12,Hope Pro5 6-Bolt 157x12,28,120,37.4,43.9,17.5,105.4,133.4,26.6,193.9,203.5,5.0,
+Erase,Erase MTB IS V2 148x12,Erase MTB IS V2 157x12,28,120,40.6,47.3,16.4,122.1,151.3,24.0,198.3,207.9,4.8,
+Hadley,Hadley 148x12,Hadley 157x12,28,120,36.9,43.8,18.8,113.9,142.6,25.1,187.1,199.5,6.6,
+OneUp,OneUp 148x12,OneUp 157x12,28,120,36.6,44.6,22.0,117.4,112.5,-4.2,185.4,217.8,17.5,
+KOM,KOM Xeno 148x12,KOM Xeno 157x12,28,120,42.1,49.2,16.9,90.1,117.0,29.9,223.2,230.7,3.4,
+DMR,DMR Zone Centerlock 148x12,DMR Zone Centerlock 157x12,28,120,32.7,39.1,19.6,113.8,134.3,18.1,171.7,186.7,8.7,
+DT Swiss,DT Swiss 350 6-Bolt 148x12,DT Swiss 350 6-Bolt 157x12,28,120,38.1,44.8,17.6,113.2,141.7,25.1,193.8,204.3,5.4,
+e*thirteen,e*thirteen Sidekick 148x12,e*thirteen Sidekick Pro 157x12,28,120,32.7,39.3,20.3,114.1,142.1,24.5,171.6,184.5,7.5,Sidekick 148 vs Sidekick Pro 157
+Onyx,Onyx MFU 148x12,Onyx 157x12,32,100,35.1,41.3,17.8,132.2,164.9,24.8,169.2,179.1,5.8,MFU 148 vs Onyx 157 (same 50 mm flanges)
+Onyx (Vesper),Onyx MFU 148x12,Onyx Vesper 157x12,32,100,35.1,40.6,15.6,132.2,162.3,22.8,169.2,176.9,4.5,MFU 148 vs Vesper 157
+Spank,Spank Hex J-Type 148x12,Spank Hex J-Type 157x12,32,100,39.4,46.9,19.2,139.9,164.5,17.6,180.6,196.1,8.6,
+Chris King,CK Centerlock 148x12,CK Centerlock 157x12,32,100,37.6,44.8,19.1,133.6,165.5,23.8,177.5,189.7,6.9,
+Project 321,Project 321 G3 148x12,Project 321 G3 157x12,32,100,36.2,46.1,27.3,109.9,122.1,11.1,182.4,212.0,16.2,
+Industry Nine Hydra 6-Bolt,I9 Hydra Mountain 6-Bolt 148x12,I9 Hydra 6-Bolt 157x12,32,100,38.7,44.8,15.8,144.2,169.6,17.7,177.1,188.2,6.3,
+Industry Nine Hydra Centerlock,I9 Hydra Centerlock 148x12,I9 Hydra Centerlock 157x12,32,100,36.3,43.7,20.4,144.8,177.7,22.7,168.2,181.8,8.1,
+Industry Nine 1/1 vs Hydra 6-Bolt,I9 1/1 Mountain 6-Bolt 148x12,I9 Hydra 6-Bolt 157x12,32,100,35.3,44.8,26.9,134.4,169.6,26.2,168.9,188.2,11.4,no 1/1 157 in catalogue
+Hope,Hope Pro5 6-Bolt 148x12,Hope Pro5 6-Bolt 157x12,32,100,35.6,41.7,17.1,124.3,156.9,26.2,173.9,182.6,5.0,
+Erase,Erase MTB IS V2 148x12,Erase MTB IS V2 157x12,32,100,38.5,44.6,16.0,143.3,177.2,23.7,177.4,186.0,4.9,
+Hadley,Hadley 148x12,Hadley 157x12,32,100,35.1,41.5,18.2,133.7,167.6,25.3,168.2,178.8,6.3,
+OneUp,OneUp 148x12,OneUp 157x12,32,100,34.6,42.4,22.3,137.5,132.2,-3.9,165.9,195.1,17.6,
+KOM,KOM Xeno 148x12,KOM Xeno 157x12,32,100,40.2,46.7,16.3,105.9,137.0,29.4,200.4,207.2,3.4,
+DMR,DMR Zone Centerlock 148x12,DMR Zone Centerlock 157x12,32,100,31.0,37.0,19.3,133.7,157.6,17.9,153.8,167.3,8.8,
+DT Swiss,DT Swiss 350 6-Bolt 148x12,DT Swiss 350 6-Bolt 157x12,32,100,36.1,42.3,17.2,133.4,166.4,24.8,172.9,182.4,5.4,
+e*thirteen,e*thirteen Sidekick 148x12,e*thirteen Sidekick Pro 157x12,32,100,31.1,37.3,19.9,134.4,167.0,24.3,153.7,165.3,7.6,Sidekick 148 vs Sidekick Pro 157
+Onyx,Onyx MFU 148x12,Onyx 157x12,28,100,31.6,37.2,17.7,115.6,144.0,24.6,156.8,166.0,5.9,MFU 148 vs Onyx 157 (same 50 mm flanges)
+Onyx (Vesper),Onyx MFU 148x12,Onyx Vesper 157x12,28,100,31.6,36.5,15.4,115.6,142.4,23.2,156.8,163.3,4.2,MFU 148 vs Vesper 157
+Spank,Spank Hex J-Type 148x12,Spank Hex J-Type 157x12,28,100,35.3,42.1,19.2,121.4,142.7,17.5,167.1,181.5,8.6,
+Chris King,CK Centerlock 148x12,CK Centerlock 157x12,28,100,33.8,40.3,19.0,116.2,143.8,23.7,164.6,176.0,6.9,
+Project 321,Project 321 G3 148x12,Project 321 G3 157x12,28,100,32.6,41.4,27.3,95.8,106.3,11.0,168.6,196.1,16.3,
+Industry Nine Hydra 6-Bolt,I9 Hydra Mountain 6-Bolt 148x12,I9 Hydra 6-Bolt 157x12,28,100,34.8,40.3,15.8,125.2,147.2,17.6,164.0,174.4,6.3,
+Industry Nine Hydra Centerlock,I9 Hydra Centerlock 148x12,I9 Hydra Centerlock 157x12,28,100,32.6,39.2,20.4,126.4,154.9,22.6,155.1,167.8,8.2,
+Industry Nine 1/1 vs Hydra 6-Bolt,I9 1/1 Mountain 6-Bolt 148x12,I9 Hydra 6-Bolt 157x12,28,100,31.7,40.3,26.8,116.8,147.2,26.1,156.5,174.4,11.5,no 1/1 157 in catalogue
+Hope,Hope Pro5 6-Bolt 148x12,Hope Pro5 6-Bolt 157x12,28,100,32.0,37.5,17.0,108.2,136.3,26.1,161.0,169.2,5.1,
+Erase,Erase MTB IS V2 148x12,Erase MTB IS V2 157x12,28,100,34.7,40.2,15.9,124.9,154.3,23.6,164.8,173.0,4.9,
+Hadley,Hadley 148x12,Hadley 157x12,28,100,31.5,37.3,18.3,116.6,145.4,24.7,155.4,165.9,6.8,
+OneUp,OneUp 148x12,OneUp 157x12,28,100,31.2,38.3,22.5,120.1,115.6,-3.8,154.0,181.1,17.6,
+KOM,KOM Xeno 148x12,KOM Xeno 157x12,28,100,36.4,42.2,16.0,93.2,120.2,29.0,185.5,191.9,3.5,
+DMR,DMR Zone Centerlock 148x12,DMR Zone Centerlock 157x12,28,100,27.9,33.3,19.3,116.3,137.1,17.8,142.6,155.1,8.8,
+DT Swiss,DT Swiss 350 6-Bolt 148x12,DT Swiss 350 6-Bolt 157x12,28,100,32.6,38.2,17.2,116.0,144.6,24.7,161.0,169.9,5.5,
+e*thirteen,e*thirteen Sidekick 148x12,e*thirteen Sidekick Pro 157x12,28,100,27.9,33.4,19.9,116.6,144.8,24.2,142.4,153.3,7.6,Sidekick 148 vs Sidekick Pro 157
