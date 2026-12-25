@@ -43,7 +43,7 @@ test('Lab link carries the tab and one build setting', () => {
 
 test('widget link writes the build to both sides and flags a clamp', () => {
   const r = L.widgetLink({ hubA: 'h6', hubB: 'h7', wheel: '27.5', tension: 85, spokes: '28' });
-  assert.equal(r.url, 'https://www.postmillenniumrenaissance.com/wheel-comparison-widget2/'
+  assert.equal(r.url, 'https://www.postmillenniumrenaissance.com/wheel-compare/'
     + '#h1=h6&h2=h7&w1=27.5&w2=27.5&td1=95&td2=95&ns=28');
   assert.equal(r.tensionClamped, true);
   assert.equal(L.widgetLink({ hubA: 'h6', hubB: 'h7', wheel: '29', tension: 120, spokes: '32' }).tensionClamped, false);
