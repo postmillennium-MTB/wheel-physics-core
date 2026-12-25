@@ -32,7 +32,7 @@
 var WheelBuildLink = (function () {
   var PAGES = {
     lab: 'https://www.postmillenniumrenaissance.com/wheel-lab/',
-    widget: 'https://www.postmillenniumrenaissance.com/wheel-comparison-widget2/',
+    widget: 'https://www.postmillenniumrenaissance.com/wheel-compare/',
   };
   var WHEEL_SIZES = ['26', '27.5', '29', '32'];
   var SPOKE_COUNTS = ['28', '32', '36'];

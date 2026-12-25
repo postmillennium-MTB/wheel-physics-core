@@ -4,6 +4,15 @@ The engine implements Matthew Ford's Mode Matrix method (Ford 2018, PhD
 thesis, Northwestern). Newest first. Dated check results live under
 `validation/`.
 
+## 2026-12-25
+
+- `js/build-link.js`: links to the comparison widget now use its current page,
+  `postmillenniumrenaissance.com/wheel-compare/`, instead of
+  `/wheel-comparison-widget2/`, the address before the page moved on
+  2026-12-22. The old address still redirects with the build intact, so links
+  already shared keep working. No engine change.
+- Tool accuracy check recorded (`validation/tool-check-2026-12-25/`).
+
 ## 2026-12-23
 
 - All 30 hubs read again at their sources, with a second source for 23 of them
