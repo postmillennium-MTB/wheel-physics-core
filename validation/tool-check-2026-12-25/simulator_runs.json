@@ -1,0 +1,43 @@
+{
+ "note": "Read from bicyclewheel.info/wheel-simulator in Claude's built-in browser: the page's own Calculate button, results from its calc_result object and its calc_P_sb_lat / calc_P_sb_rad functions (newtons, divided by 9.81 as the page does). Slider steps were set to 'any' so 36.3 mm and 211 N*m^2 could be entered exactly. CK Centerlock 157x12 re-run on 2026-12-25 at the tools' current figures (DS 28.8 / NDS 40.3 mm, flanges 57.4 mm); the CK Centerlock 148x12 was re-run the same day as a control and gave the 2026-12-22 values to every digit. The two DMR Zone runs are from 2026-12-22 (those hubs have not changed).",
+ "inputs": "DT Swiss TK540 preset (550 g, radial 211, lateral 260, torsional 75), 700C/29er (622), 32 steel spokes, 3-cross, 2.0 mm, 120 kgf drive side",
+ "rim_radius_m": 0.306,
+ "runs": {
+  "h6 CK Centerlock 148x12": {
+   "nds_kgf": 79.61218208603303,
+   "K_lat_Nm": 130191.84083358225,
+   "K_rad_Nm": 5204288.243157022,
+   "K_tor_Nrad": 195541.95243197383,
+   "T_c_N": 3309.8839581579127,
+   "P_sb_lat_kgf": 46.827812571282486,
+   "P_sb_rad_kgf": 208.2471325823312
+  },
+  "h7 CK Centerlock 157x12": {
+   "nds_kgf": 86.07258855051619,
+   "K_lat_Nm": 161810.83702613896,
+   "K_rad_Nm": 5209862.074318819,
+   "K_tor_Nrad": 195736.69232761677,
+   "T_c_N": 4009.2857642491163,
+   "P_sb_lat_kgf": 56.83851835143134,
+   "P_sb_rad_kgf": 226.02546697797723
+  },
+  "h27 DMR Zone Centerlock 148x12": {
+   "nds_kgf": 66.62594468399024,
+   "K_lat_Nm": 130568.86015418539,
+   "K_rad_Nm": 5134261.070849738,
+   "K_tor_Nrad": 185532.44272271858,
+   "T_c_N": 3286.3021964158306,
+   "P_sb_lat_kgf": 37.46946572724381,
+   "P_sb_rad_kgf": 171.8500643783718
+  },
+  "h26 DMR Zone Centerlock 157x12": {
+   "nds_kgf": 73.53036890540128,
+   "K_lat_Nm": 154293.18924012085,
+   "K_rad_Nm": 5159921.186668218,
+   "K_tor_Nrad": 186061.6036248527,
+   "T_c_N": 3811.407599193707,
+   "P_sb_lat_kgf": 45.389971186980794,
+   "P_sb_rad_kgf": 191.02505901297008
+  }
+ }
+}

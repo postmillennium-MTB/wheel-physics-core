@@ -1,0 +1,31 @@
+hub,lab_peak_tDS,ford_peak_tDS,lab_F_lat,ford_F_lat,F_lat_diff_pct,pass
+h1 Onyx MFU 148x12,248,248,62.039,62.039,5.6e-14,true
+h5 Spank Hex J-Type 148x12,254,255,70.891,70.891,8.7e-5,true
+h6 CK Centerlock 148x12,247,247,66.150,66.150,2.2e-14,true
+h8 Project 321 G3 148x12,211,211,56.163,56.163,8.9e-14,true
+h10 I9 Hydra Mountain 6-Bolt 148x12,262,262,71.432,71.432,4.4e-14,true
+h12 I9 Hydra Centerlock 148x12,267,267,68.173,68.173,6.7e-14,true
+h14 I9 1/1 Mountain 6-Bolt 148x12,252,252,63.214,63.214,1.3e-13,true
+h15 Hope Pro5 6-Bolt 148x12,235,235,60.245,60.245,2.4e-13,true
+h17 Erase MTB IS V2 148x12,261,261,70.685,70.685,2.2e-14,true
+h20 Hadley 148x12,251,251,62.706,62.706,5.6e-14,true
+h21 OneUp 148x12,257,257,63.069,63.069,6.7e-14,true
+h23 KOM Xeno 148x12,198,198,59.179,59.179,1.3e-13,true
+h27 DMR Zone Centerlock 148x12,256,256,56.560,56.560,1.3e-13,true
+h28 DT Swiss 350 6-Bolt 148x12,248,248,63.835,63.835,2.0e-13,true
+h30 e*thirteen Sidekick 148x12,258,258,56.870,56.870,1.8e-13,true
+h2 Onyx 157x12,290,290,82.840,82.840,4.4e-14,true
+h3 Onyx Vesper 157x12,288,288,80.740,80.740,4.4e-14,true
+h4 Spank Hex J-Type 157x12,281,281,91.197,91.197,8.9e-14,true
+h7 CK Centerlock 157x12,286,286,88.406,88.406,4.4e-14,true
+h9 Project 321 G3 157x12,215,215,72.130,72.130,8.9e-14,true
+h11 I9 Hydra 6-Bolt 157x12,292,292,90.137,90.137,0.0e+0,true
+h13 I9 Hydra Centerlock 157x12,307,307,91.630,91.630,1.3e-13,true
+h16 Hope Pro5 6-Bolt 157x12,278,278,80.521,80.521,4.4e-14,true
+h18 Erase MTB IS V2 157x12,304,304,92.679,92.679,6.7e-14,true
+h19 Hadley 157x12,295,295,84.301,84.301,6.7e-14,true
+h22 OneUp 157x12,237,237,71.753,71.753,4.4e-14,true
+h24 KOM Xeno 157x12,237,237,79.036,79.036,1.8e-13,true
+h26 DMR Zone Centerlock 157x12,286,286,73.545,73.545,1.1e-13,true
+h29 DT Swiss 350 6-Bolt 157x12,291,291,84.929,84.929,2.2e-13,true
+h31 e*thirteen Sidekick Pro 157x12,301,301,77.173,77.173,1.8e-13,true
