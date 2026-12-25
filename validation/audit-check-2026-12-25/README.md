@@ -19,7 +19,7 @@ acting on. The review itself is not stored here.
 | Rim used | DT Swiss TK540, Ford-measured (EI lat 260, EI rad 211, GJ 75 N·m², EA 7.2 MN) |
 | Engine commit | `60f6a5b` (core `main`) |
 | Ford's code commit | `6fc380c` |
-| Verdict | Review's maths findings confirmed: no calculation errors. One real tool-layer bug confirmed: the Lab opens 32″ wheels at 100 kgf, the widget at 120 kgf. Other findings are documented model limits or minor tidying. |
+| Verdict | Review's maths findings confirmed: no calculation errors. One real tool-layer bug confirmed: the Lab opens 32″ wheels at 100 kgf, the widget at 120 kgf (fix: MTB-wheel-lab #59, owner chose 120). Other findings are documented model limits or minor tidying (Lab #59, widget #39). |
 | Re-run | `node tension_32in.cjs`, `node cross_2v3.cjs` (from this folder) and the four standing checks in `../README.md` |
 
 ## In plain words
@@ -134,10 +134,46 @@ The Lab README's catalogue stiffness range ("29 in, 32H, 2.0 mm spokes,
 correct for 100 kgf, but the tools' default is 120 kgf, where it reads 102.1 to
 141.5 and 118.1 to 174.1. Not wrong, but it is not the build a visitor sees.
 
+## Defaults and site functions reviewed
+
+The checks before this one compared the tools on builds whose every input
+was set explicitly, which proves the maths but not what a visitor sees on
+arrival. From this check on, a tool accuracy check also reviews the tools'
+opening defaults and what the visitor-facing controls do (see "Format for a
+new check" in `../README.md`).
+
+**Opening defaults**, read from each page's own state after a fresh load
+(built pages, headless Chromium):
+
+| Setting | Lab `main` `e64f1a2` | Lab with the fix (MTB-wheel-lab #59) | Widget `e1cdd88` | Match? |
+|---|---|---|---|---|
+| Hubs | CK Centerlock 148 / 157 (h6 / h7) | same | h6 / h7 | Yes |
+| Wheel size | 29″ | 29″ | 29″ both sides | Yes |
+| Spoke count | 32 | 32 | 32 | Yes |
+| DS tension at 26″, 27.5″, 29″ | 120 kgf | 120 kgf | 120 kgf | Yes |
+| DS tension at 32″ (link with no tension, and choosing 32″ on the page) | **100 kgf** | 120 kgf | 120 kgf | **No on `main`**; yes with #59 |
+| Spoke diameter | 2.0 mm (fixed) | same | 2.0 mm all four | Yes |
+| Rim | TK540 260 / 211 / 75 N·m², EA 7.2 MN (fixed) | same | same (editable) | Yes |
+| Fourier modes | 24 (fixed) | same | 24 (8 / 16 / 24 / 48 offered) | Yes |
+| Rim offset | 0 mm | same | none (no control) | Yes at 0 |
+| Tension range offered | 80–125 kgf | same | 95–125 kgf | Different by design; build links snap to each tool's range |
+
+**Controls reviewed:** the Lab's wheel-size buttons (choosing 26″, 27.5″
+and 32″ sets 120 kgf with #59; a tension set by hand or in a link is kept),
+build links in both directions (Lab smoke test), the Lab's rim offset and
+tight-side swap (outside review, confirmed in code), the widget's spoke
+diameter, rim and mode controls (feed the same engine; covered by the drift
+check).
+
+**Not reviewed:** the live pages themselves (this environment cannot open
+the site; the built files were used), the SIMULATION hit sizes and the S-N
+fatigue curve (labelled illustrative), share text, "My wheel", themes and
+colours, and each tab's charts beyond COMPARE.
+
 ## Not covered
 
 - The review's independent NumPy implementation, Fourier-truncation table,
   butted-spoke series model and smeared-vs-discrete percentages were not
   re-run; the first is covered by `../independent-check-2026-12-22/`.
-- Live pages were not opened from this environment.
+- Live pages were not opened from this environment; built files from the commits above were used.
 - Colour, layout and wording outside the findings above.
