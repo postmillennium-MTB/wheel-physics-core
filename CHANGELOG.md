@@ -4,6 +4,12 @@ The engine implements Matthew Ford's Mode Matrix method (Ford 2018, PhD
 thesis, Northwestern). Newest first. Dated check results live under
 `validation/`.
 
+## 2026-12-29
+
+- README "License": the work written for this repo now carries the all rights
+  reserved notice used across Post Millennium Renaissance's repos. `LICENSE` and
+  `js/engine.js` keep Matthew Ford's MIT terms. No engine change.
+
 ## 2026-12-25
 
 - `js/build-link.js`: links to the comparison widget now use its current page,

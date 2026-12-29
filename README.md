@@ -378,7 +378,8 @@ tools check it with `parse()` when they read it.
 `bike-wheel-calc`, MIT-licensed, included unmodified as a git submodule.
 `js/engine.js` is a derivative port of that same work and carries the
 same MIT terms.
-The validation scripts, tests and documentation written for this repo are
-© PostMillennium MTB, 2026. The PDFs under `papers/` and `literature/`
+The validation scripts, tests and documentation written for this repo:
+© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered.
+That notice does not cover `js/engine.js` or Ford's work. The PDFs under `papers/` and `literature/`
 belong to their authors and publishers, and each submodule keeps its own
 terms (see [`CREDITS.md`](./CREDITS.md)).
